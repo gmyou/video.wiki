@@ -1,12 +1,13 @@
-A VAST-compliant ad response is a well-formed XML document, compliant with XML 1.0 so that standard XML requirements such as character entities and `<!--XML comments-->` should be honored. It must also pass a schema check against the VAST 3.0 XML Schema Definition (XSD) that is distributed in conjunction with this document. Lastly, it must conform to certain additional dependencies that cannot be expressed in the VAST 3.0 XSD. These dependencies are outlined in this section and further described throughout this document.
+VAST 호환 광고 응답은 XML 1.0과 호환되는 올바른 형식의 XML 문서이므로 문자 엔티티 및 '<! - XML comments ->'와 같은 표준 XML 요구 사항을 준수해야합니다. 또한이 문서와 함께 배포되는 VAST 3.0 XML 스키마 정의 (XSD)에 대한 스키마 검사를 통과해야합니다. 마지막으로 VAST 3.0 XSD에서 표현할 수없는 특정 종속성을 준수해야합니다. 이러한 종속성은이 섹션에서 설명하고이 문서 전체에서 자세히 설명합니다.
 
 # Declaring the VAST response
-All VAST responses share the same general structure. Each VAST response is declared with <VAST> as its topmost element along with the version attribute indicating the official version with which the response is compliant. For example, a VAST 3.0 response is declared as follows:
+모든 VAST 응답은 동일한 일반 구조를 공유합니다. 각 VAST 응답은 응답이 준수하는 공식 버전을 나타내는 version 속성과 함께 최상위 요소로`<VAST> '로 선언됩니다. 예를 들어 VAST 3.0 응답은 다음과 같이 선언됩니다.
 ```xml
 <VAST version=”3.0”>
 ```
-As with all XML documents, each element must be closed after details nested within the element are provided. The following example is a VAST response with one nested <Ad> element.
+모든 XML 문서와 마찬가지로, 각 요소는 요소 내에 중첩 된 세부 사항이 제공된 후에 닫혀 야합니다. 다음 예는 하나의 중첩 된 <Ad> 요소가있는 VAST 응답입니다.
 ```xml
 <VAST version=”3.0”> <Ad>
 <!--ad details go here--> </Ad>
 </VAST>
+```
