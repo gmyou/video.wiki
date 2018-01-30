@@ -30,3 +30,16 @@ VAST 3.0에는 광고에 대한 시퀀스 속성이 추가되었습니다. 위 �
 **Note**
 > 여러 개의 `<Ad>` 요소가 시퀀스 속성과 함께 제공되는 경우 광고 포드 형식이 지원되면 포드로 표시되어야합니다. 지원되지 않거나 포드를 재생할 수없는 경우 비디오 플레이어는 제공된 오류 추적 URI를 요청해야합니다.
 VMAP를 사용할 때 특별한 예외가 존재합니다.
+
+**Ad Attributes**
+
+Two attributes are available for the `<Ad>` elment:
+• id: an ad server-defined identifier string for the ad
+• sequence: a number greater than zero `(0)` that identifies the sequence in which an ad should play; all
+`<Ad>` elements with sequence values are part of a pod and are intended to be played in sequence
+
+**Ad Structure**
+
+각각의`<Ad>`는 다음 도표에서 보여지는 것처럼 하나의`<InLine>`요소 또는`<Wrapper>`요소를 포함합니다.
+![Inline와 Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.2.2.2.png?raw=true)
+
