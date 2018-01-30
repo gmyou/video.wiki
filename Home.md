@@ -20,4 +20,10 @@
 
 2-1. [Compliance](https://github.com/gmyou/video/wiki/Compliance#compliance)
 
-2-2. General VAST Document Structure
+2-2. [General VAST Document Structure] (https://github.com/gmyou/video/wiki/General-VAST-Document-Structure)
+
+2-2-1 [Declaring the VAST response](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#declaring-the-vast-response)
+
+2-2-2 [The Root <Ad> Element](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#the-root-ad-element)
+
+2-2-3 The <Wrapper> Element
