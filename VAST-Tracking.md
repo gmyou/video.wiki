@@ -13,7 +13,7 @@ VAST 형식으로 게재 된 광고를 추적하는 작업은 VAST 응답의 여
 
 * `<VAST>` Tracking Elements
     * `<Error>` contains a URI to a tracking resource that the video player should request upon receiving a “no ad” response
-* <InLine> and <Wrapper> Tracking Elements
+* `<InLine>` and <Wrapper> Tracking Elements
     * `<Error>` contains a URI to a tracking resource that the video player should request if for some reason the InLine ad could not be served
     * `<Impression>` contains a URI to a tracking resource that the video player should request when the ad 
     * “impression” metric should be counted, typically when the first frame of the InLine ad is displayed to the user
