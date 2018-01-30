@@ -34,8 +34,9 @@ VMAP를 사용할 때 특별한 예외가 존재합니다.
 **Ad Attributes**
 
 Two attributes are available for the `<Ad>` elment:
-• id: an ad server-defined identifier string for the ad
-• sequence: a number greater than zero `(0)` that identifies the sequence in which an ad should play; all
+
+* id: an ad server-defined identifier string for the ad
+* sequence: a number greater than zero `(0)` that identifies the sequence in which an ad should play; all
 `<Ad>` elements with sequence values are part of a pod and are intended to be played in sequence
 
 **Ad Structure**
