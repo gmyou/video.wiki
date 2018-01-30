@@ -5,7 +5,6 @@ player situations including some of the following:
 * Video players in **Internet-connected TVs**
 * Video playback through **IPTV** or **other set-top-box environments**
 
-# How VAST Works 
 > 일반적으로 VAST에서 지원하는 광고 게재 프로세스에는 동영상 플레이어에서 동영상 광고를 요청하고 VAST 응답을 표시하며 광고 노출 및 기타 이벤트에 대한 추적 정보를 서버로 다시 보냅니다. 이 작업은 동영상 플레이어와 광고 서버 (일반적으로 게시자)간에 또는 동영상 플레이어와 여러 광고 서버간에 직접 수행 할 수 있습니다.
 
 ## Single AD Server
