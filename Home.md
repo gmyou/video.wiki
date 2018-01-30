@@ -26,4 +26,6 @@
 
 2-2-2 [The Root <Ad> Element](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#the-root-ad-element)
 
-2-2-3 [The Wrapper & InLine Element](https://github.com/gmyou/video/wiki/The--Wrapper-&-InLine--Element)
+2-2-3 [The Wrapper Element](https://github.com/gmyou/video/wiki/The--Wrapper-&-InLine--Element#the-wrapper-element)
+
+2-2-4 [The InLine Element](https://github.com/gmyou/video/wiki/The--Wrapper-&-InLine--Element#the-inline-element)
