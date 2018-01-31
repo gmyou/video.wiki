@@ -49,4 +49,12 @@ A `<Companion>` element many contain the `<TrackingEvents>`, `<CompanionClickThr
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.3.7.png?raw=true)
 
-The `<TrackingEvents>` element may contain one or more `<Tracking>` elements, but the only event available for tracking under each Companion is the creativeView event. The creativeView event tracks whether the Companion creative was viewed. This view does not count as an impression because impressions are only counted for the Ad and the Companion is only one part of the Ad.
+The `<TrackingEvents>` element may contain one or more `<Tracking>` elements, but the only event available for tracking under each Companion is the `creativeView` event. The `creativeView` event tracks whether the Companion creative was viewed. This view does not count as an impression because impressions are only counted for the Ad and the Companion is only one part of the Ad.
+
+The `<CompanionClickThrough>` element is provided to enable a clickthrough for any static resources that cannot provide clickthroughs of their own.
+
+The `<CompanionClickTracking>` element is used to track clicks in the companion creative when the creative handles the clickthrough using an interactive API such as VPAID.
+
+See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
+
+As with all tracking events that are implemented, the video player must send a request to the tracking URI provided. When multiple `creativeView` tracking events are provided, the video player must send requests for each of the events provided simultaneously or as close in time as possible. Any delay in sending requests for all `creativeView` tracking events may result in count discrepancies for the participating ad servers.
