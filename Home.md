@@ -35,3 +35,5 @@
 2-2-5-1 [Summary of VAST Tracking Elements](https://github.com/gmyou/video/wiki/VAST-Tracking#summary-of-vast-tracking-elements)
 
 2-2-5-2 [ClickThrough and ClickTracking Elements](https://github.com/gmyou/video/wiki/ClickThrough-and-ClickTracking-Elements)
+
+2-2-5-3 The `<Impression>` Element
