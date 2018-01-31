@@ -18,3 +18,16 @@ When electing to play a Pod of ads returned by the ad server, the video player s
 When an Ad Pod is the result of following a VAST `<Wrapper>` the same impression and tracking URIs in the VAST `<Wrapper>` are called as each Ad is played in the Pod.
 
 Should an Ad in a Pod fail to play after a “no ad” response from a secondary ad server, the video player should substitute an un-played stand-alone Ad from the response. See section 2.4.2.4 for details on a no ad response.
+
+## Ad Pod Example
+
+In the following VAST example, the first three `<Ad>` elements form the Pod; the last two are stand-alone ads. The video player must choose between displaying the three-ad Pod, or one or more of the standalone ads. Within the VAST response, the three elements of the Pod need not appear in the right order or back to back, but the video player must find and display Pod ads sequentially.
+```xml
+<VAST>
+  <Ad sequence=1>...</Ad>
+  <Ad sequence=2>...</Ad> 
+  <Ad sequence=3>...</Ad> 
+  <Ad>...</Ad>
+  <Ad>...</Ad>
+</VAST>
+```
