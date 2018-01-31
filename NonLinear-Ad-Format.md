@@ -14,3 +14,7 @@ Each `<NonLinear>` element may have one or more resource elements that may be on
 Iframe on the publisher’s page.
 * HTMLResource: Describes a “snippet” of HTML code to be inserted directly within the publisher’s
 HTML page code.
+
+**Video Player Implementation Note**
+ 
+> In order to ensure that the video player can display at least one NonLinear creative, multiple `<NonLinear>` elements may be provided, each containing a different resource file. The video player should poll each `<NonLinear>` element to determine which creative is offered in a format the video player can support.
