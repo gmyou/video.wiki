@@ -1,28 +1,28 @@
 # VAST Requirements by Compliance Format
-In VAST 3.0, a video player may choose to support different video ad formats while maintaining VAST- compliant status. Video players may opt to support one or more of five VAST ad formats:
+VAST 3.0에서 동영상 플레이어는 VAST 호환 상태를 유지하면서 다양한 동영상 광고 형식을 지원하도록 선택할 수 있습니다. 동영상 플레이어는 5 가지 VAST 광고 형식 중 하나 이상을 지원할 수 있습니다.:
 * Linear Ads
 * Skippable Linear Ads*
 * Companion Ads*
 * NonLinear Ads
 * Ad Pods*
 
-*Skippable Linear Ads and Ad Pods require support for Linear Ads. Companion Ads require support for either Linear Ads or NonLinear Ads.
+*건너 뛸 수있는 선형 광고 및 광고 포드는 선형 광고를 지원해야합니다. 컴패니언 광고는 선형 광고 또는 비선형 광고에 대한 지원이 필요합니다.
 
-Providing optional compliance formats enable video players to be compliant with VAST guidelines while only supporting the formats that best suit their video publishing model. Allowing the option of complying with select ad formats helps to increase adoption across the industry, making it easier for video ad servers to increase reach across more publisher platforms.
+선택적 컴플라이언스 형식을 제공하면 동영상 플레이어가 VAST 가이드 라인을 준수하면서 동영상 게시 모델에 가장 적합한 형식 만 지원할 수 있습니다. 일부 광고 형식을 준수하는 옵션을 허용하면 업계 전반에서 채택률이 높아져 동영상 광고 서버가 더 많은 게시자 플랫폼에서 도달 범위를 넓히는 것이 쉬워집니다.
 
 **Identifying Ad Formats in a VAST Response**
-The following table summarizes the properties for elements found in a VAST response that represents one of the five VAST ad formats. A check ✓ under one of the ad format columns indicates that the VAST element in that row should be found in the VAST response.
+다음 표는 다섯 가지 VAST 광고 형식 중 하나를 나타내는 VAST 응답에서 발견 된 요소의 속성을 요약 한 것입니다. 광고 형식 열 중 하나의 확인란 ✓은 해당 행의 VAST 요소가 VAST 응답에서 발견되어야 함을 나타냅니다.
 
-Engineers can use the following table to program video players that quickly identify the VAST Ad formats included in the VAST response.
+엔지니어는 다음 표를 사용하여 VAST 응답에 포함 된 VAST 광고 형식을 빠르게 식별하는 동영상 플레이어를 프로그래밍 할 수 있습니다.
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.png?raw=true)
 
-> *Companion creative must be served with either Linear or NonLinear creative and cannot be served alone. Also, the `<CompanionAds>` element can be served in a VAST response for any other ad format. As long as the attribute, required=”none”, is present the video player can choose to ignore any companion creative included.
+> *컴패니언 광고 소재는 선형 또는 비선형 광고 소재로 게재되어야하며 단독으로 게재 될 수 없습니다. 또한 '<CompanionAds>'요소는 다른 광고 형식에 대한 VAST 응답에서 게재 될 수 있습니다. required = "none"속성이있는 한 동영상 플레이어는 포함 된 모든 컴패니언 광고 소재를 무시하도록 선택할 수 있습니다.
 
-Signature element properties for other formats may be found but can be ignored if they represent an ad format not supported.
+다른 형식의 서명 요소 속성을 찾을 수는 있지만 지원되지 않는 광고 형식을 나타내는 경우 무시할 수 있습니다.
 
-For example, if the video player supports only Linear Ads but the VAST response contains `<Ad>` elements with sequence attributes intended to play as an Ad Pod, as long as there’s at least one `<Ad>` element with no sequence attribute, the video player can ignore the additional sequenced `<Ad>` elements. But if the only options for ad formats found in the VAST response are those of a format the video player doesn’t support, then the video player can reject the ad and notify the ad server using the `<Error>` element for the `<Ad>`.
+예를 들어 동영상 플레이어가 선형 광고 만 지원하지만 VAST 응답에 시퀀스 속성이없는 '<Ad>'요소가 하나 이상있는 경우 Ad Pod로 재생할 시퀀스 속성이 포함 된 '<Ad>'요소가 포함되어있는 경우 비디오 플레이어는 추가 된 시퀀스 된 <Ad> 요소를 무시할 수 있습니다. 그러나 VAST 응답에서 발견 된 광고 형식에 대한 유일한 옵션이 동영상 플레이어에서 지원하지 않는 형식 인 경우 동영상 플레이어는 광고를 거부하고 '오류'요소를 사용하여 광고 서버에 알릴 수 있습니다. <Ad> '.
 
-Likewise, if a video player supports multiple formats such as both Linear Ads and Companion Ads (supporting the popular “linear with companion” offering), the signature element properties for both formats should be respected.
+마찬가지로 동영상 플레이어가 선형 광고 및 컴패니언 광고와 같은 여러 형식을 지원하는 경우 (인기있는 "선형과 함께 제공"제공) 두 형식의 서명 요소 속성을 존중해야합니다.
 
 Details for each of these compliance categories follow in sections 2.3.1-2.3.5.
