@@ -51,3 +51,17 @@ The following diagram illustrates a `<Companion>` element with two resource file
  
 > VAST 3.0 now allows multiple resource elements for one `<Companion>` element. The video player should poll `<Companion>` elements to find the most appropriate creative to display. For example, if the content publisher accepts html resource files, then the video player should look for the <HTMLResource> element among the available resource files in the `<Companion>`.
 Previous versions of VAST allowed only one resource file for each `<Companion>` element. This is a significant change and should be noted.
+
+The following VAST example is a sample of a `<Companion>` element with multiple resource files:
+```xml
+<CompanionAds required=”all”>
+ <Companion id=1>
+  <StaticResource type=”image/jpg”><![CDATA[http://AdServer.com/companion1.jpg]></StaticResource>
+  <HTMLResource><!CDATA[http://AdServer.com/companion1.html]> </HTMLResource>
+ </Companion>
+ <Companion id=2>
+  <StaticResource type=”image/jpg”><![CDATA[http://AdServer.com/companion2.jpg]></StaticResource>
+  <HTMLResource><!CDATA[http://AdServer.com/companion2.html]> </HTMLResource>
+ </Companion>
+</CompanionAds>
+```
