@@ -29,3 +29,20 @@ The following elements are available under the `<NonLinear>` element:
 
 **General Implementation Note**
 > The `<TrackingEvents>` element for NonLinear creative is provided under the `<NonLinearAds>` element, not the nested `<NonLinear>` element.
+
+## NonLinear Attributes
+The following attributes are available for the `<NonLinear>` element. Required attributes:
+* **width**: (required) the pixel width of the placement slot for which the creative is intended
+* **height**: (required) the pixel height of the placement slot for which the creative is intended
+
+Optional attributes:
+* **id**: an optional identifier for the creative
+* **expandedWidth**: the maximum width in pixels of the creative in its expanded state
+* **expandedHeight**: the maximum height in pixels of the creative in its expanded state
+* **scalable**: a Boolean value that identifies whether the creative can scale to new dimensions relative to
+the video player when the video player is resized
+* **maintainAspectRatio**: a Boolean value the identifies whether the aspect ratio of the creative should
+be maintained when it is scaled to new dimensions as the video player is resized
+* **minSuggestedDuration**: the minimum suggested duration that the creative should be displayed;
+duration is in the format HH:MM:SS.mmm (where .mmm is in milliseconds and is optional)
+* **apiFramework**: the API necessary to communicate with the creative if available
