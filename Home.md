@@ -39,3 +39,7 @@
 2-2-5-3 [The `<Impression>` Element](https://github.com/gmyou/video/wiki/The-Impression-Element#the-impression-element)
 
 2-2-5-4 [Impression vs. `Start` Event](https://github.com/gmyou/video/wiki/The-Impression-Element#impression-vs-start-event)
+
+2-2-5-5 [Multiple Impressions](https://github.com/gmyou/video/wiki/The-Impression-Element#multiple-impressions)
+
+2-2-5-6 [Tracking Records for Multiple Parties](https://github.com/gmyou/video/wiki/The-Impression-Element#tracking-records-for-multiple-parties)
