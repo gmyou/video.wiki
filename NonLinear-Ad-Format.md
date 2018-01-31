@@ -46,3 +46,7 @@ be maintained when it is scaled to new dimensions as the video player is resized
 * **minSuggestedDuration**: the minimum suggested duration that the creative should be displayed;
 duration is in the format HH:MM:SS.mmm (where .mmm is in milliseconds and is optional)
 * **apiFramework**: the API necessary to communicate with the creative if available
+
+**Video Player Implementation Note**
+> In order to ensure that the video player can display at least one NonLinear creative, multiple `<NonLinear>` elements may be provided, each containing a different resource file. The video player should poll each `<NonLinear>` element to determine which creative is offered in a format the video player can support.
+
