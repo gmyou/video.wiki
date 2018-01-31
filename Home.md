@@ -43,3 +43,5 @@
 2-2-5-5 [Multiple Impressions](https://github.com/gmyou/video/wiki/The-Impression-Element#multiple-impressions)
 
 2-2-5-6 [Tracking Records for Multiple Parties](https://github.com/gmyou/video/wiki/The-Impression-Element#tracking-records-for-multiple-parties)
+
+2-2-6 [The `<Creatives>` Element](https://github.com/gmyou/video/wiki/The-Creatives-Element#the-creatives-element)
