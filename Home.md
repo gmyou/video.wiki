@@ -24,7 +24,7 @@
 
 2-2-1 [Declaring the VAST response](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#declaring-the-vast-response)
 
-2-2-2 [The Root <Ad> Element](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#the-root-ad-element)
+2-2-2 [The Root `<Ad>` Element](https://github.com/gmyou/video/wiki/General-VAST-Document-Structure#the-root-ad-element)
 
 2-2-3 [The Wrapper Element](https://github.com/gmyou/video/wiki/The--Wrapper-&-InLine--Element#the-wrapper-element)
 
