@@ -12,8 +12,12 @@ When the ad unit handles the clickthrough using an API such as VPAID, tracking t
 The <TrackingEvents> element may contain one or more `<Tracking>` elements. An event attribute for the <Tracking> element enables ad servers to include tracking URIs for events they want to track. The event attribute is represented in the following example of a partial VAST response:
 ```xml
 <TrackingEvents>
-<Tracking event=”firstQuartile”>
-<![CDATA[http://adserver.com/firstQuartilePixel.gif]> </Tracking>
+  <Tracking event=”firstQuartile”>
+    <![CDATA[http://adserver.com/firstQuartilePixel.gif]>
+  </Tracking>
 </TrackingEvents>
 ```
 If present, video players send a request to the URI in a <Tracking> event when the corresponding event occurs in the playback of the Linear creative. If the `<Tracking>` element for a particular event is not provided then no action is expected of the video player.
+
+**General Implementation Note**
+> Some of the tracking events offered in VAST 3.0 are new and not covered by the metrics defined in the 2008 IAB Digital Video In-Stream Ad Metrics Definitions document. No conflict should exist between metrics described in the two documents, but VAST 3.0 offers more options for tracking and apply (as of the release of the this document) only to VAST 3.0.
