@@ -48,3 +48,24 @@ Required Attributes:
 * type: MIME type for the file container. Popular MIME types include, but are not limited to “video/x- flv” for Flash Video and “video/mp4” for MP4
 * *width: the native width of the video file, in pixels
 * *height: the native height of the video file, in pixels
+
+
+*For media files that have no width and height (such as with an audio-only file), values of “0” are acceptable.
+
+Optional Attributes:
+
+* codec: the codec used to encode the file which can take values as specified by RFC 4281: http://tools.ietf.org/html/rfc4281
+* id: an identifier for the media file
+* bitrate or minBitrate and maxBitrate: for progressive load video, the bitrate value specifies the
+average bitrate for the media file; otherwise the minBitrate and maxBitrate can be used together to
+specify the minimum and maximum bitrates for streaming videos
+* scalable: identifies whether the media file is meant to scale to larger dimensions
+* maintainAspectRatio: a Boolean value that indicates whether aspect ratio for media file
+dimensions should be maintained when scaled to new dimensions
+* apiFramework: identifies the API needed to execute an interactive media file
+
+**Video Player Implementation Note**
+ 
+> Multiple media files are often included in creative elements in order to ensure that at least one of the files can display most optimally to the user. The video player is required to choose only one <MediaFile> element to display, and should choose the one that will display best to the user on his or her device.
+
+> Some video players may only look at the first media file available and disregard the creative when it can’t be displayed, but the first media file provided may not be most appropriate media file for display to the user. The video player should poll all media files before choosing one to display.
