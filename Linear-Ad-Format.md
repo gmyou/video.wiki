@@ -21,3 +21,30 @@ Or alternately:
 ```xml
 <Duration>00:00:30.000</Duration>
 ```
+
+The .mmm extension for milliseconds should be used whenever possible to avoid stopping the creative
+prematurely.
+
+A `<MediaFiles>` element may contain multiple `<MediaFile>` elements (described in the next section), each of which must be of the duration defined in the Linear duration element. Minor variations resulting from the transcoding process are acceptable.
+
+## The <MediaFiles> Element
+The `<MediaFiles>` element is a container for one or more `<MediaFile>` elements, each of which contains a CDATA-wrapped URI to the media file to be downloaded or streamed for the Linear creative. Linear creative are typically video files, but static images may also be used.
+
+A `<MediaFiles>` element may contain multiple `<MediaFile>` elements, each one best suited to a different technology or device. When an ad may be served to multiple video platforms, one platform (i.e. device) may need the media file in a different format than what another platform needs. More specifically, different devices are capable of displaying video files with different encodings and containers, and at different bitrates.
+
+Thus, for ads delivered cross-platform, the VAST document usually contains multiple alternative `<MediaFile>` elements, each with different container-codec versions and at a few different bitrates. Only the media file best matched to the video player system should be displayed. The creative content should be the same for each media file.
+
+**Ad Server Implementation Note**
+> For ads to be delivered cross-platform, the ad server should return a VAST response containing multiple alternative `<MediaFile>` elements, each with different container- codec versions and at a few different bitrates.
+
+The `<MediaFile>` element also has several attributes that the video player uses to select a media file to display to the user. The video player must choose only one media file to display, and should choose the one that will display best to the user on his or her device and with the devices existing capabilities (video decoder, network connection, etc.).
+
+## Media File Attributes
+The following attributes are available for the <MediaFile> element. 
+
+Required Attributes:
+
+* delivery: either “progressive” for progressive download protocols (such as HTTP) or “streaming” for streaming protocols.
+* type: MIME type for the file container. Popular MIME types include, but are not limited to “video/x- flv” for Flash Video and “video/mp4” for MP4
+* *width: the native width of the video file, in pixels
+* *height: the native height of the video file, in pixels
