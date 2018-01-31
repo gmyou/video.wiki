@@ -55,3 +55,5 @@ Regardless of the progress event record, publishers and advertisers must negotia
 
 **General Implementation Note**
 > Video players complying with the Skippable Ad format must support the progress event, but actual counts based on progress values are dependent on terms negotiated between the publisher and advertiser.
+
+The progress event provides metrics comparable to the quartile tracking events (i.e. firstquartile, midpoint, thirdquartile, complete) when progress offsets are set at 25%, 50%, 75% and 100%. However, progress events are tracked separately so quartile events must still be supported when provided.
