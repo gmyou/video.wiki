@@ -60,4 +60,6 @@
 
 2.3.1.10 [The Optional <AdParameters> Element](https://github.com/gmyou/video/wiki/Multiple-Tracking-Events-of-the-Same-Type#the-optional-adparameters-element)
 
-2.3.2 Skippable Linear Creative
+2.3.2 [Skippable Linear Creative](https://github.com/gmyou/video/wiki/Skippable-Linear-Creative)
+
+2.3.3 Companion Ad Format
