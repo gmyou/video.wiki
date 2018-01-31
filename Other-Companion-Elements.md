@@ -25,3 +25,28 @@ The following attributes are available for the `<Companion>` element. Required a
 * height: (required) the pixel height of the placement slot for which the creative is intended
 
 Each `<Companion>` element must specify the intended display placement dimensions in pixels using the width and height attributes. These dimensions should reflect the dimensions of the placement on the page that is targeted, so that the video player can use them to match the Companion to the right ad spot on the page.
+
+The optional assetWidth and assetHeight attributes described below may be used to provide pixel dimensions for the creative asset. The dimensions of the actual resource may differ slightly from intended placement dimension although variations are discouraged.
+
+Optional attributes:
+
+* id: an optional identifier for the creative
+* assetWidth: the pixel width of the creative
+* assetHeight: the pixel height of the creative
+* expandedWidth: the maximum pixel width of the creative in its expanded state
+* expandedHeight: the maximum pixel height of the creative in its expanded state
+* apiFramework: the API necessary to communicate with the creative if available
+* adSlotID: used to identify desired placement on a publisher’s page; values to be used should be
+discussed between publishers and advertisers
+* required: a value of either “all,” “any,” or “none” identifying whether (and how many) of the
+companion creative should be displayed with the ad (see section 2.3.3.4 for details)
+
+## The Optional adSlotID Attribute for `<Companion>`
+Advertisers and publishers can use the adSlotID attribute to match Companion creative to appropriate placement areas reserved on the Publishers page. Values for this attribute have yet to be determined, as long as the value returned by the ad server matches one offered by the video player and the dimensions are compatible, the video player should respect the ad server’s suggestion.
+
+## Tracking Details
+A `<Companion>` element many contain the `<TrackingEvents>`, `<CompanionClickThrough>` or `<CompanionClickTracking>` or '<CompanionClickTracking>' elements, as represented int the following diagram.
+
+![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.3.7.png?raw=true)
+
+
