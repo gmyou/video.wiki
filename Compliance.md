@@ -13,13 +13,10 @@ VAST 규격 광고 서버는이 문서에 정의 된 VAST XML 스키마를 준�
 VAST 호환 동영상 플레이어는 VAST 광고 응답에서 제공하는 지침에 따라 동영상 플레이어의 명시된 형식 지원에 따라 VAST 응답으로 광고를 표시 할 수 있어야합니다.
 
 * Rendering the ad asset(s) correctly
-* Respecting ad server instructions in a VAST response including those of any subsequent ad servers
-called in a chain of VAST wrapper responses, providing the responses are VAST-compliant
+* VAST 래퍼 응답 체인에서 호출되는 후속 광고 서버를 포함하여 VAST 응답의 광고 서버 지침 준수, 응답 제공은 VAST 호환
 * Responding to supported user-interactions
 * Sending appropriate tracking information back to the ad server
-* Supporting XML conventions such as standard comment syntax (i.e. acknowledge VAST comments in
-the standard XML syntax: `<!--comment-->`)
-
+* 표준 주석 구문과 같은 XML 규칙을 지원합니다 (예 : 표준 XML 구문 :`<! - comment ->`)
 적절한 광고 디스플레이 및 VAST 지원에 대한 세부 정보는이 문서 전체에서 정의됩니다.
 
 **Requesting VAST Ad Format**
