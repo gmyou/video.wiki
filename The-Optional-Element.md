@@ -50,3 +50,12 @@ screen.
 * *closeLinear: the user clicked the close button on the creative. The name of this event distinguishes it from the existing “close” event described in the 2008 IAB Digital Video In-Stream Ad Metrics Definitions, which defines the “close” metric as applying to non-linear ads only. The “closeLinear” event extends the “close” event for use in Linear creative.
 * *skip: the user activated a skip control to skip the creative, which is a different control than the one used to close the creative.
 * *progress: the creative played for a duration at normal speed that is equal to or greater than the value provided in an additional attribute for offset. Offset values can be time in the format HH:MM:SS or HH:MM:SS.mmm or a percentage value in the format n%. Multiple progress events with different values can be used to track multiple progress points in the Linear creative timeline.
+
+*Metrics introduced in VAST 3.0.
+
+**The expand and collapse metrics described in the 2008 IAB Digital Video In-Stream Ad Metrics Definitions are used to track when the video player itself is expanded to fullscreen and collapse from fullscreen to its original size. To remain compliant with the 2008 guidelines, these metrics should be used accordingly. In VAST 3.0, the metrics fullscreen and exitFullscreen can be used, leaving expand and collapse to track creative behavior rather than video player behavior. To use fullscreen and exitFullscreen while maintaining compliancy with the 2008 guidelines, use a common tracking URI for both fullscreen and expand and another common URI for exitFullscreen and collapse.
+
+**Video Player Implementation Note**
+> If one or more `<Tracking>` elements are present in a creative, the video player must request the tracking resource from the URI identified in the relevant `<Tracking>` element for all tracking events when the corresponding event occurs in the playback of the creative.
+
+> If `<ClickTracking>` elements are present, the video player must request the tracking resource from the supplied URI when the user clicks the creative. Multiple `<ClickTracking>` URIs must be requested simultaneously (or as close in time as possible) when the user clicks the creative.
