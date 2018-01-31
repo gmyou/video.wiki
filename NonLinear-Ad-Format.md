@@ -47,14 +47,11 @@ be maintained when it is scaled to new dimensions as the video player is resized
 duration is in the format HH:MM:SS.mmm (where .mmm is in milliseconds and is optional)
 * **apiFramework**: the API necessary to communicate with the creative if available
 
-**Video Player Implementation Note**
-> In order to ensure that the video player can display at least one NonLinear creative, multiple `<NonLinear>` elements may be provided, each containing a different resource file. The video player should poll each `<NonLinear>` element to determine which creative is offered in a format the video player can support.
+## Executable Media Files
+VAST supports the case where the media file is an “executable file.” In other words, it is code that must be executed in a runtime environment. Ad servers can take advantage of certain VAST features to specify creative with custom interactivity, or with custom tracking behavior. For example, a SWF file executes in the Flash Player. A JavaScript file executes in a web browser. In most cases the creativeType attribute identifies the executable file technology to the video player, enabling the video player to execute the media file if the technology is supported.
 
-## Other NonLinear Elements
-The following elements are available under the `<NonLinear>` element:
-* NonLinearClickThrough: provides a URL to an advertiser-related page when the user clicks the ad; only necessary for static resource files that lack technology to provide a clickthrough
-* NonLinearClickTracking: in an InLine, NonLinear creative, this element is used to track NonLinear clickthroughs in cases where the creative handles the clickthrough, such as when an API like VPAID is used
-* AdParameters: used to pass information to the creative unit; includes the attribute xmlEncoded that is a Boolean value for identifying whether the `<AdParameters>` value is xml encoded.
+In some cases, a VAST response may be used to send a file that executes using the VPAID API or some other API to communicate dynamically with the video player. The apiFramework attribute can be used to specify an API used in such cases. Please see http://iab.net/vpaid for more information about VPAID.
 
-**General Implementation Note**
-> The `<TrackingEvents>` element for NonLinear creative is provided under the `<NonLinearAds>` element, not the nested `<NonLinear>` element.
+In other cases, an ad serving system may want to send data to the media file using VAST. For example, the ad server may want to tell the media file something about the platform to which it’s being served, what server to talk to, or even what creative to display. In this case, the ad server can include an `<AdParameters>` element that wraps information in a CDATA block for the executable media file to retrieve. The precise mechanism for passing the AdParameters information to the executable media file is flexible and depends on the API framework that is used.
+
+When a VAST response is used to serve a VPAID ad unit, the `<AdParameters>` element is currently the only way to pass information from the VAST response into the VPAID object; no other mechanism is provided.
