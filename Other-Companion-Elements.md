@@ -58,3 +58,7 @@ The `<CompanionClickTracking>` element is used to track clicks in the companion 
 See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
 
 As with all tracking events that are implemented, the video player must send a request to the tracking URI provided. When multiple `creativeView` tracking events are provided, the video player must send requests for each of the events provided simultaneously or as close in time as possible. Any delay in sending requests for all `creativeView` tracking events may result in count discrepancies for the participating ad servers.
+
+**Ad Server Implementation Note**
+ 
+> A `<CompanionClickThrough>` element is provided to enable a clickthrough for Companion creative that is a `<StaticResource>`. Creative resources that are provided under `<IFrameResource>` and `<HTMLResource>` can provide their own clickthrough.
