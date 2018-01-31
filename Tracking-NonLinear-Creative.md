@@ -7,3 +7,13 @@ The tracking element structure for a NonLinear creative is illustrated in a diag
 A `<NonLinearClickThrough>` element is provided to enable a clickthrough on NonLinear creative served in the `<StaticResource>` element. Since other creative resource types can implement their own clickthrough within the creative, the `<NonLinearClickThrough>` element should only be used to provide clickthroughs for static resource files. The NonLinear clickthrough URI can also be used to track the click in most cases.
 
 When the ad unit handles the clickthrough using an API such as VPAID, tracking the clickthrough can be done using the `<NonLinearClickTracking>` element. See section 2.2.5.2 for details about when to use the clickthrough and clicktracking elements.
+
+**NonLinear Tracking Events**
+The <TrackingEvents> element may contain one or more `<Tracking>` elements. An event attribute for the <Tracking> element enables ad servers to include tracking URIs for events they want to track. The event attribute is represented in the following example of a partial VAST response:
+```xml
+<TrackingEvents>
+<Tracking event=”firstQuartile”>
+<![CDATA[http://adserver.com/firstQuartilePixel.gif]> </Tracking>
+</TrackingEvents>
+```
+If present, video players send a request to the URI in a <Tracking> event when the corresponding event occurs in the playback of the Linear creative. If the `<Tracking>` element for a particular event is not provided then no action is expected of the video player.
