@@ -47,3 +47,17 @@
 2-2-6 [The `<Creatives>` Element](https://github.com/gmyou/video/wiki/The-Creatives-Element#the-creatives-element)
 
 2-3 [VAST Requirements by Compliance Format](https://github.com/gmyou/video/wiki/VAST-Requirements-by-Compliance-Format)
+
+2.3.1~2.3.1.5 [Linear Ad Format](https://github.com/gmyou/video/wiki/Linear-Ad-Format)
+
+2.3.1.6 [The Optional `<VideoClicks>` Element](https://github.com/gmyou/video/wiki/The-Optional-Element#the-optional--element)
+
+2.3.1.7 [Tracking Linear Creative](https://github.com/gmyou/video/wiki/The-Optional-Element#tracking-linear-creative)
+
+2.3.1.8 [Multiple Tracking Events of the Same Type](https://github.com/gmyou/video/wiki/Multiple-Tracking-Events-of-the-Same-Type#multiple-tracking-events-of-the-same-type)
+
+2.3.1.9 [Executable Media Files](https://github.com/gmyou/video/wiki/Multiple-Tracking-Events-of-the-Same-Type#executable-media-files)
+
+2.3.1.10 [The Optional <AdParameters> Element](https://github.com/gmyou/video/wiki/Multiple-Tracking-Events-of-the-Same-Type#the-optional-adparameters-element)
+
+2.3.2 Skippable Linear Creative
