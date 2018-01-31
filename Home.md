@@ -37,3 +37,5 @@
 2-2-5-2 [ClickThrough and ClickTracking Elements](https://github.com/gmyou/video/wiki/ClickThrough-and-ClickTracking-Elements)
 
 2-2-5-3 [The `<Impression>` Element](https://github.com/gmyou/video/wiki/The-Impression-Element#the-impression-element)
+
+2-2-5-4 [Impression vs. `Start` Event](https://github.com/gmyou/video/wiki/The-Impression-Element#impression-vs-start-event)
