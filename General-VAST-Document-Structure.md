@@ -36,8 +36,7 @@ VMAP를 사용할 때 특별한 예외가 존재합니다.
 Two attributes are available for the `<Ad>` elment:
 
 * id: an ad server-defined identifier string for the ad
-* sequence: a number greater than zero `(0)` that identifies the sequence in which an ad should play; all
-`<Ad>` elements with sequence values are part of a pod and are intended to be played in sequence
+* sequence: 광고가 재생되어야하는 순서를 식별하는 `0`보다 큰 숫자. 순서 값을 가진 모든 `<Ad>` 요소는 꼬투리의 일부이며 순차적으로 재생되도록 의도되어 있습니다
 
 **Ad Structure**
 
