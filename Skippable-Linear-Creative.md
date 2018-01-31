@@ -52,3 +52,6 @@ The following example provides a tracking URI for a progress event that is trigg
 Video players that support Skippable Linear Ads must send a request to the URI provided for the progress event, if one is provided. If progress offsets are provided in percentage values when duration is unknown, then the video player can ignore the progress event. Multiple progress events with different offset values may be used to track different time points in the Linear creative timeline.
 
 Regardless of the progress event record, publishers and advertisers must negotiate the terms for counting views based on progress events.
+
+**General Implementation Note**
+> Video players complying with the Skippable Ad format must support the progress event, but actual counts based on progress values are dependent on terms negotiated between the publisher and advertiser.
