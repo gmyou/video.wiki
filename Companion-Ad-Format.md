@@ -42,3 +42,12 @@ Iframe on the publisher’s page.
 HTML page code.
 
 VAST 3.0 allows for multiple resource files in one `<Companion>` element. The video player should poll the resource files in each `<Companion>` element to find the most appropriate file to display.
+
+The following diagram illustrates a `<Companion>` element with two resource files. The video player should display the Companion creative using the most appropriate resource file provided.
+
+![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.3.2.png?raw=true)
+
+**Video Player Implementation Note**
+ 
+> VAST 3.0 now allows multiple resource elements for one `<Companion>` element. The video player should poll `<Companion>` elements to find the most appropriate creative to display. For example, if the content publisher accepts html resource files, then the video player should look for the <HTMLResource> element among the available resource files in the `<Companion>`.
+Previous versions of VAST allowed only one resource file for each `<Companion>` element. This is a significant change and should be noted.
