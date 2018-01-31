@@ -49,4 +49,4 @@ A `<Companion>` element many contain the `<TrackingEvents>`, `<CompanionClickThr
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.3.7.png?raw=true)
 
-
+The `<TrackingEvents>` element may contain one or more `<Tracking>` elements, but the only event available for tracking under each Companion is the creativeView event. The creativeView event tracks whether the Companion creative was viewed. This view does not count as an impression because impressions are only counted for the Ad and the Companion is only one part of the Ad.
