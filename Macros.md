@@ -1,14 +1,14 @@
 ## Macros
-Sometimes ad servers would like to collect metadata from the video player when tracking event URIs are accessed. For example, the position of the video player playhead at the time a tracking event URI is accessed is useful to the ad server and is data that can only be known at the time of the prescribed tracking event. This data cannot be built into the URI at the time the VAST response is built and served.
+때로 광고 서버는 이벤트 URI를 추적 할 때 동영상 플레이어에서 메타 데이터를 수집하려고합니다. 예를 들어 추적 이벤트 URI에 액세스 할 때 동영상 플레이어 재생 헤드의 위치는 광고 서버에 유용하며 규정 된 추적 이벤트 당시에 만 알 수있는 데이터입니다. VAST 응답을 작성하고 제공 할 때이 데이터를 URI에 내장 할 수 없습니다.
 
-The following macros enable the video player to provide certain details to the ad server at the time tracking URIs are accessed.
+다음 매크로를 사용하면 추적 URL에 액세스 할 때 동영상 플레이어가 광고 서버에 특정 세부 정보를 제공 할 수 있습니다.
 
-* **[ERRORCODE]**: replaced with one of the error codes listed in section 2.4.2.3 when the associated error occurs; reserved for error tracking URIs.
-* **[CONTENTPLAYHEAD]**: replaced with the current time offset “HH:MM:SS.mmm” of the video content.
-* **[CACHEBUSTING]**: replaced with a random 8-digit number.
+* **[ERRORCODE]**: 관련 오류가 발생할 경우 2.4.2.3 절에 나열된 오류 코드 중 하나로 대체됩니다. URI를 추적하는 오류 용으로 예약되어 있습니다.
+* **[CONTENTPLAYHEAD]**: 비디오 내용의 현재 시간 오프셋 "HH : MM : SS.mmm"으로 대체되었습니다.
+* **[CACHEBUSTING]**: 임의의 8 자리 숫자로 대체 됨.
 * **[ASSETURI]**: replaced with the URI of the ad asset being played.
 
 When replacing macros, the video player must correctly percent-encode any characters as defined by
 RFC 3986.
 
-VAST doesn’t provide any guidance on URI format, but using the `[CACHEBUSTING]` macro simplifies trafficking, enabling ad servers to easily search and replace the appropriate macro for cache busting.
+VAST는 URI 형식에 대한 지침을 제공하지는 않지만`[CACHEBUSTING]`매크로를 사용하면 트래 피킹이 간단 해져 광고 서버가 캐시 무효화를위한 적절한 매크로를 쉽게 검색하고 바꿀 수 있습니다.
