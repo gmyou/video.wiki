@@ -96,3 +96,5 @@
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/6-2.png?raw=true)
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/6-3.png?raw=true)
 * 나열된 요소 중 하나가 필요하거나 요소의 요구 사항이 상위 요소가 사용되는지 여부에 따라 다릅니다. 인라인 소재의 경우 Linear, NonLinearAds 또는 CompanionAd의 요소 중 적어도 하나 이상이 필요합니다.
+
+### 7. [VAST Terminology](https://github.com/gmyou/video/wiki/VAST-Terminology#vast-terminology)
