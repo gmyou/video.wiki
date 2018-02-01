@@ -17,15 +17,15 @@ HTML page code.
 
 **Video Player Implementation Note**
  
-> In order to ensure that the video player can display at least one NonLinear creative, multiple `<NonLinear>` elements may be provided, each containing a different resource file. The video player should poll each `<NonLinear>` element to determine which creative is offered in a format the video player can support.
+> 비디오 플레이어가 적어도 하나의 NonLinear 크리에이티브를 표시 할 수 있도록, 각각 다른 리소스 파일을 포함하는 여러 개의 <NonLinear> 요소가 제공 될 수 있습니다. 동영상 플레이어는 각 '<NonLinear>'요소를 폴링하여 동영상 플레이어가 지원할 수있는 형식으로 제공되는 소재를 결정해야합니다.
 
 
 ## Other NonLinear Elements
 The following elements are available under the `<NonLinear>` element:
 
-* NonLinearClickThrough: provides a URL to an advertiser-related page when the user clicks the ad; only necessary for static resource files that lack technology to provide a clickthrough
-* NonLinearClickTracking: in an InLine, NonLinear creative, this element is used to track NonLinear clickthroughs in cases where the creative handles the clickthrough, such as when an API like VPAID is used
-* AdParameters: used to pass information to the creative unit; includes the attribute xmlEncoded that is a Boolean value for identifying whether the `<AdParameters>` value is xml encoded.
+* **NonLinearClickThrough**: provides a URL to an advertiser-related page when the user clicks the ad; only necessary for static resource files that lack technology to provide a clickthrough
+* **NonLinearClickTracking**: in an InLine, NonLinear creative, this element is used to track NonLinear clickthroughs in cases where the creative handles the clickthrough, such as when an API like VPAID is used
+* **AdParameters**: used to pass information to the creative unit; includes the attribute xmlEncoded that is a Boolean value for identifying whether the `<AdParameters>` value is xml encoded.
 
 **General Implementation Note**
 > The `<TrackingEvents>` element for NonLinear creative is provided under the `<NonLinearAds>` element, not the nested `<NonLinear>` element.
@@ -48,11 +48,10 @@ duration is in the format HH:MM:SS.mmm (where .mmm is in milliseconds and is opt
 * **apiFramework**: the API necessary to communicate with the creative if available
 
 ## Executable Media Files
-VAST supports the case where the media file is an “executable file.” In other words, it is code that must be executed in a runtime environment. Ad servers can take advantage of certain VAST features to specify creative with custom interactivity, or with custom tracking behavior. For example, a SWF file executes in the Flash Player. A JavaScript file executes in a web browser. In most cases the creativeType attribute identifies the executable file technology to the video player, enabling the video player to execute the media file if the technology is supported.
+VAST는 미디어 파일이 "실행 파일"인 경우를 지원합니다. 즉, 런타임 환경에서 실행해야하는 코드입니다. 광고 서버는 특정 VAST 기능을 활용하여 맞춤 상호 작용 기능 또는 맞춤 추적 기능으로 광고 소재를 지정할 수 있습니다. 예를 들어, SWF 파일은 Flash Player에서 실행됩니다. JavaScript 파일은 웹 브라우저에서 실행됩니다. 대부분의 경우 creativeType 특성은 동영상 플레이어에 대한 실행 파일 기술을 식별하여 기술이 지원되는 경우 동영상 플레이어가 미디어 파일을 실행할 수 있도록합니다.
 
-In some cases, a VAST response may be used to send a file that executes using the VPAID API or some other API to communicate dynamically with the video player. The apiFramework attribute can be used to specify an API used in such cases. Please see http://iab.net/vpaid for more information about VPAID.
+경우에 따라 VAST 응답을 사용하여 VPAID API 또는 일부 다른 API를 사용하여 실행되는 파일을 전송하여 동영상 플레이어와 동적으로 통신 할 수 있습니다. apiFramework 속성은 이러한 경우에 사용되는 API를 지정하는 데 사용될 수 있습니다. VPAID에 대한 자세한 내용은 http://iab.net/vpaid를 참조하십시오.
 
-In other cases, an ad serving system may want to send data to the media file using VAST. For example, the ad server may want to tell the media file something about the platform to which it’s being served, what server to talk to, or even what creative to display. In this case, the ad server can include an `<AdParameters>` element that wraps information in a CDATA block for the executable media file to retrieve. The precise mechanism for passing the AdParameters information to the executable media file is flexible and depends on the API framework that is used.
+다른 경우에는 광고 게재 시스템에서 VAST를 사용하여 미디어 파일로 데이터를 전송할 수 있습니다. 예를 들어, 광고 서버는 게재되는 플랫폼, 대화 할 서버 또는 표시 할 광고 소재에 대해 미디어 파일에 알리고 싶어 할 수 있습니다. 이 경우 광고 서버는 실행 가능한 미디어 파일이 검색 할 수 있도록 CDATA 블록에 정보를 래핑하는 <AdParameters> 요소를 포함 할 수 있습니다. AdParameters 정보를 실행 가능한 미디어 파일에 전달하는 정확한 메커니즘은 유연하며 사용되는 API 프레임 워크에 따라 다릅니다.
 
-When a VAST response is used to serve a VPAID ad unit, the `<AdParameters>` element is currently the only way to pass information from the VAST response into the VPAID object; no other mechanism is provided.
-
+VAST 응답을 사용하여 VPAID 광고 단위를 게재하는 경우 현재 '<AdParameters>'요소 만 VAST 응답의 정보를 VPAID 객체로 전달할 수있는 유일한 방법입니다. 다른 메커니즘은 제공되지 않습니다.
