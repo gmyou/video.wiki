@@ -83,6 +83,4 @@
 
 2.4.3.5 [Icon Clicks and Tracking](https://github.com/gmyou/video/wiki/Icon-Clicks-and-Tracking#icon-clicks-and-tracking)
 
-2.4.3.5 [Icon Clicks and Tracking](https://github.com/gmyou/video/wiki/Icon-Clicks-and-Tracking#icon-clicks-and-tracking)
-
 2.4.4 [Macros](https://github.com/gmyou/video/wiki/Macros#macros)
