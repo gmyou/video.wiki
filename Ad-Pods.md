@@ -1,10 +1,10 @@
 # Ad Pods
-A pod of ads is a sequence of Linear ads that are played back to back. Commercial breaks on TV are examples of pods. Pods are commonly used in long-form videos to create a TV-like ad experience.
+광고 모음은 연속적으로 재생되는 일련의 선형 광고입니다. TV 광고 중단은 광고 모음의 예입니다. 광고 모음은 TV와 같은 광고 환경을 만들기 위해 긴 형식의 비디오에서 주로 사용됩니다.
 
 ## Ad Pods and Stand-Alone Ads
-A pod of ads is described by a single VAST response with multiple `<Ad>` elements, each with a distinct sequence attribute, starting with 1 and numbered sequentially. Only Linear ads can comprise a Pod and all `<Ad>` elements with sequence numbers are part of the Pod. The exception to this requirement is that the last Ad in a Pod may contain a NonLinear creative in addition to the Linear creative. All `<Ad>` elements with no sequence number are not part of the Pod and are considered to be stand-alone ads.
+광고 모음은 '<Ad>'요소가 여러 개있는 단일 VAST 응답으로 설명되며 각 요소는 고유 한 시퀀스 속성을 가지며 1로 시작하고 순차적으로 번호가 매겨집니다. 선형 광고 만이 포드를 구성 할 수 있으며 시퀀스 번호가있는 모든 `<Ad>` 요소는 포드의 일부입니다. 이 요구 사항의 예외는 포드의 마지막 광고가 선형 광고 이외에 비선형 광고 소재를 포함 할 수 있다는 것입니다. 시퀀스 번호가없는 모든 '<Ad>'요소는 광고 모음의 일부가 아니며 독립 실행 형 광고로 간주됩니다.
 
-The following diagram represents the structure of a VAST response with three sequential ads considered part of an Ad Pod and one stand-alone Ad. The diagram also illustrates how the last Ad in a Pod may contain a NonLinear creative in addition to the Linear creative.
+다음 다이어그램은 광고 포드의 일부인 3 개의 순차적 광고와 1 개의 독립형 광고로 이루어진 VAST 응답 구조를 나타냅니다. 다이어그램에는 선형 광고 이외에 비선형 광고 소재가 포드의 마지막 광고에 포함될 수있는 방법도 나와 있습니다.
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.5.1.png?raw=true)
 
