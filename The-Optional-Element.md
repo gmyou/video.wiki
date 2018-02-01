@@ -32,8 +32,8 @@
 > VAST 3.0에서 제공되는 추적 이벤트 중 일부는 새롭고 2008 IAB 디지털 비디오 인스 트림 광고 통계 정의 문서에 정의 된 측정 항목에서 다루지 않습니다. 두 문서에 설명 된 측정 항목 간에는 충돌이 없어야하지만 VAST 3.0은 더 많은 추적 옵션을 제공하며 (이 문서의 출시 시점에) VAST 3.0에만 적용됩니다.
 
 The `<Tracking>` event types are as follows:
-* **creativeView**: not to be confused with an impression, this event indicates that an individual creative portion of the ad was viewed. An impression indicates the first frame of the ad was displayed; however an ad may be composed of multiple creative, or creative that only play on some platforms and not others. This event enables ad servers to track which ad creative are viewed, and therefore, which platforms are more common.
-* **start**: this event is used to indicate that an individual creative within the ad was loaded and playback began. As with creativeView, this event is another way of tracking creative playback.
+* **creativeView**: 노출과 혼동하지 않기 위해이 이벤트는 광고의 개별 광고 소재 부분이 조회되었음을 나타냅니다. 노출은 광고의 첫 번째 프레임이 표시되었음을 나타냅니다. 그러나 광고는 여러 플랫폼 또는 일부 플랫폼에서만 재생되는 여러 광고 소재 또는 광고 소재로 구성 될 수 있습니다. 이 이벤트를 통해 광고 서버는 어떤 광고를 볼 수 있는지를 추적 할 수 있으므로 어느 플랫폼이 더 보편적인지 추적 할 수 있습니다.
+* **start**: 이 이벤트는 광고 내의 개별 광고 소재가로드되고 재생이 시작되었음을 나타내는 데 사용됩니다. creativeView와 마찬가지로이 이벤트는 소재 재생을 추적하는 또 다른 방법입니다.
 * **firstQuartile**: the creative played for at least 25% of the total duration.
 * **midpoint**: the creative played for at least 50% of the total duration.
 * **thirdQuartile**: the creative played for at least 75% of the duration.
@@ -48,10 +48,10 @@ screen.
 * ****exitFullscreen**: the user activated the control to reduce video player size to original dimensions.
 * ****expand**: the user activated a control to expand the creative.
 * ****collapse**: the user activated a control to reduce the creative to its original dimensions.
-* ***acceptInvitationLinear**: the user activated a control that launched an additional portion of the creative. The name of this event distinguishes it from the existing “acceptInvitation” event described in the 2008 IAB Digital Video In-Stream Ad Metrics Definitions, which defines the “acceptInivitation” metric as applying to non-linear ads only. The “acceptInvitationLinear” event extends the metric for use in Linear creative.
-* ***closeLinear**: the user clicked the close button on the creative. The name of this event distinguishes it from the existing “close” event described in the 2008 IAB Digital Video In-Stream Ad Metrics Definitions, which defines the “close” metric as applying to non-linear ads only. The “closeLinear” event extends the “close” event for use in Linear creative.
+* ***acceptInvitationLinear**: 사용자가 광고 소재의 추가 부분을 시작한 컨트롤을 활성화했습니다. 이 이벤트의 이름은 'acceptInivitation'측정 항목을 비선형 광고에만 적용하는 것으로 정의하는 2008 IAB 디지털 비디오 인스 트림 광고 측정 항목 정의에 설명 된 기존의 "acceptInvitation"이벤트와 구별됩니다. "acceptInvitationLinear"이벤트는 선형 광고 소재에서 사용할 측정 항목을 확장합니다.
+* ***closeLinear**: 사용자가 광고 소재의 닫기 버튼을 클릭했습니다. 이 이벤트의 이름은 2008 IAB 디지털 비디오 인스 트림 광고 통계 정의에 설명 된 기존의 '닫기'이벤트와 구별됩니다.이 이벤트는 '닫힌'측정 항목을 비선형 광고에만 적용하는 것으로 정의합니다. 'closeLinear'이벤트는 선형 광고 소재에서 사용할 수 있도록 '닫기'이벤트를 확장합니다.
 * ***skip**: the user activated a skip control to skip the creative, which is a different control than the one used to close the creative.
-* ***progress**: the creative played for a duration at normal speed that is equal to or greater than the value provided in an additional attribute for offset. Offset values can be time in the format HH:MM:SS or HH:MM:SS.mmm or a percentage value in the format n%. Multiple progress events with different values can be used to track multiple progress points in the Linear creative timeline.
+* ***progress**: 광고 소재가 오프셋의 추가 속성에 제공된 값보다 크거나 같은 표준 속도로 재생됩니다. 오프셋 값은 HH : MM : SS 또는 HH : MM : SS.mmm 형식 또는 n % 형식의 백분율 값 형식의 시간이 될 수 있습니다. 다른 값을 가진 여러 진행 이벤트를 사용하여 선형 창의 타임 라인에서 여러 진행 상황을 추적 할 수 있습니다.
 
 *Metrics introduced in VAST 3.0.
 
