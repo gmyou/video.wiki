@@ -30,3 +30,12 @@ VAST 2.0 but will have to map the XML to VAST 3.0 before sending the response.
 * The exact mechanism by which an ad network exposes the ability to ask for a specific VAST XML
 version by the player is out of scope of this document.
 
+Video Players:
+
+* Video players that add support for VAST 3.0 should also support VAST 2.0.
+* Video players that support VAST 2.0 and do not immediately plan to add support for VAST 3.0 should
+do one of the following:
+  * Negotiate with ad network(s) to make ensure that you only receive VAST 2.0 responses. This
+may or may not require change to the player code.
+  * Test your player to make sure that it can accept VAST 3.0 ads and render them at theVAST
+2.0 functionality level.
