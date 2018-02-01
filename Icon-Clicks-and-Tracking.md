@@ -29,3 +29,14 @@ The following example focuses on the `<IconViewTracking>` element in a VAST resp
   </IconViewTracking>
 </Icon>
 ```
+
+The tracking resource for the `<IconViewTracking>` element in the example above should not be loaded until 5 seconds after the creative served with the icon is visible to the user.
+
+### Precedence and Conflict Management:
+As an Ad goes through a delivery chain, companies may include their own Icon element in their wrapper responses. Sometimes these multiple icon elements are all for the same program and the video player must decide on only one icon to display. When icon elements represent more than one program, one icon from each program should be displayed.
+
+The video player can use its own business rules to decide which icon to display, along with any specific program recommendations. For example, when multiple AdChoices icons are offered, the DAA program recommendation is to select the icon that is closest to the creative. To comply with the AdChoices program when multiple AdChoices icons are served, the video player must choose the icon closest to the creative.
+
+If no other rules govern the selection of which icon to display, the video player should choose the one closest to the creative. That is, if the `<Icon>` element is included within the Inline Ad, then that icon is the closest to the creative. However, if the Inline Ad contains no <Icon> element, but the last Wrapper Ad in a chain of Wrappers did contain the `<Icon>` element, then the icon from that last Wrapper Ad is the one closest to the creative.
+
+When multiple icons from more than one icon program is included in a chain of Wrapper ads, the video player must decide which icon from each program should be displayed. Again, the video player can use its own business rules; however, the icons must not overlap each other. If all program icons use the same `xPosition` and `yPosition` values, the video player can use `width` and `height` attribute values to offset coordinates relative to the display area of the Ad creative.
