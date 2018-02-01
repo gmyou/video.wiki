@@ -1,4 +1,4 @@
-### Wrapper Chain and Multiple Ad Management Using Attributes
+****### Wrapper Chain and Multiple Ad Management Using Attributes
 VAST 응답 체인에서 추가 래퍼에 대한 관문 인 Wrapper는 후속 래퍼가 제공되지 못하도록하거나 후속 래퍼에서 광고를 어떻게 할 것인지 비디오 플레이어에 지시 할 수 있습니다.
 
 예를 들어 래퍼 (Wrapper)는 비디오 플레이어를 광고용 네트워크로 리디렉션 할 수 있습니다. 대상 네트워크에 제공 할 광고가없는 경우 광고용 네트워크로 리디렉션 될 수 있습니다. 그러나 원래 래퍼는 광고 선택을 대상 네트워크로만 제한하려고 할 수 있습니다.
@@ -7,32 +7,31 @@ VAST 응답 체인에서 추가 래퍼에 대한 관문 인 Wrapper는 후속 �
 
 Wrapper chain and multiple Ad management is handled with three attributes for the `<Wrapper>` element in VAST:
 
-* followAdditonalWrappers: a Boolean value that identifies whether subsequent wrappers after a requested VAST response is allowed. If false, any Wrappers received (i.e. not an Inline VAST response) should be ignored. Otherwise, VAST Wrappers received should be accepted.
-* allowMultipleAds: a Boolean value that identifies whether multiple ads are allowed in the requested VAST response. If true, both Pods and stand-alone ads are allowed. If false, only the first stand-alone Ad (i.e. no sequence value for the Ad) in the requested VAST response is allowed.
-* fallbackOnNoAd: a Boolean value that provides instruction for using an available Ad when the requested VAST response returns no ads. If true, the video player should select from any stand-alone ads available. If false and the Wrapper represents an Ad in a Pod, the video player should move on to the next Ad in a Pod; otherwise, the video player can follow through at its own discretion where no-ad responses are concerned.
+* **followAdditonalWrappers**: 요청 된 VAST 응답 이후의 후속 래퍼가 허용되는지 여부를 식별하는 부울 값입니다. false 인 경우 수신 된 래퍼 (인라인 VAST 응답이 아님)는 무시해야합니다. 그렇지 않으면 수신 된 VAST 래퍼를 수락해야합니다.
+* **allowMultipleAds**: 요청 된 VAST 응답에 여러 광고가 허용되는지 여부를 나타내는 부울 값. true 인 경우 광고 모음과 독립 실행 형 광고가 모두 허용됩니다. false 인 경우 요청 된 VAST 응답의 첫 번째 독립 실행 형 Ad (즉 광고의 시퀀스 값 없음) 만 허용됩니다.
+* **fallbackOnNoAd**: 요청 된 VAST 응답에서 광고가 반환되지 않을 때 사용 가능한 광고를 사용하기위한 지침을 제공하는 부울 값입니다. true 인 경우 동영상 플레이어는 사용 가능한 독립 실행 형 광고 중에서 하나를 선택해야합니다. false이고 래퍼가 광고 모음의 광고를 나타내면 동영상 플레이어는 광고 모음의 다음 광고로 이동해야합니다. 그렇지 않은 경우 동영상 플레이어는 광고없는 응답이 관련된 자체 재량에 따라이를 수행 할 수 있습니다.
 
 **Infinite Loops**
-When serving an Ad involves a chain of Wrappers, an infinite loop is possible where a chain of Wrappers never results in a final InLine VAST response. The video player can be programmed to detect these loops and react accordingly.
+광고를 게재 할 때 Wrappers 체인이 포함 된 경우 Wrappers 체인이 최종 InLine VAST 응답을 가져 오지 않는 무한 루프가 가능합니다. 비디오 플레이어는 이러한 루프를 감지하고 이에 따라 반응하도록 프로그래밍 할 수 있습니다.
 
 **Video Player Implementation Note**
-> The video player should be aware of infinite Wrapper loops and be prepared to respond either with an `<Error>` or other appropriate action.
+> 비디오 플레이어는 무한 래퍼 루프를 알고 있어야하며`<Error> '또는 다른 적절한 조치로 응답 할 준비가되어 있어야합니다.
 
 ### Wrapper Creative
-Since a Wrapper redirects the video player to another server for the Ad, including creative in the Wrapper is optional. In some cases, the Companion creative for an Ad may be included with resource files in the Wrapper, while redirecting the video player to another server for the Inline Linear or NonLinear portion of the Ad.
+래퍼는 비디오 플레이어를 광고의 다른 서버로 리디렉션하므로 래퍼의 광고 소재는 선택 사항입니다. 경우에 따라 광고의 컴패니언 광고 소재가 래퍼의 리소스 파일에 포함될 수 있으며 동영상 플레이어를 광고의 인라인 선형 또는 비선형 부분에 대한 다른 서버로 리디렉션하는 경우도 있습니다.
 
-Creative elements in a Wrapper are typically used to collect tracking information on the InLine creative that are served subsequent to the Wrapper. If the `<Creatives>` element is included in the Wrapper, one or more `<Creative>` elements may be included (but is not required; an empty <Creatives> element is acceptable). At most, each `<Creative>` element may contain one of: `<Linear>`, `<NonLinearAds>`, or `<CompanionAds>`.
-
+Wrapper의 크리에이티브 요소는 일반적으로 Wrapper 이후에 제공되는 InLine 소재의 추적 정보를 수집하는 데 사용됩니다. Wrapper에 `<Creatives>`요소가 포함되어 있다면 하나 이상의 `<Creative>`요소가 포함될 수 있지만 필수는 아니며 빈 `<Creatives>` 요소도 허용됩니다. 각각의 `<Creative>` 요소는`<Linear>`,`<NonLinearAds>`,`<CompanionAds>`중 하나를 포함 할 수 있습니다.
 Wrapper creative differ from InLine creative. The following sections describe each in detail.
 
 ### Linear Creative Format within a Wrapper
-The most important difference between a Wrapper Linear creative and an Inline one is that a Wrapper Linear creative is absent of any media files. The only elements allowed in a Wrapper Linear creative are `<VideoClicks>` and `<TrackingEvents>`. These tracking elements enable tracking data to be collected at the Wrapper for any events that occur in the Inline Linear creative that is served following the Wrapper.
+래퍼 선형 소재와 인라인 소재의 가장 중요한 차이점은 래퍼 선형 소재에 미디어 파일이 없음을들 수 있습니다. 래퍼 선형 소재에서 허용되는 요소는 '<VideoClick> 및 <TrackingEvents>뿐입니다. 이러한 추적 요소를 사용하면 래퍼 다음에 게재되는 인라인 선형 소재에서 발생하는 모든 이벤트에 대해 래퍼에서 추적 데이터를 수집 할 수 있습니다.
 
 A Linear creative in a VAST Wrapper is structured as illustrated in the following diagram:
 
 ![Linear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.4.png?raw=true)
 
 **Video Player Implementation Note**
-The video player must send requests to each of the tracking URIs provided in the Wrapper elements under `<TrackingEvents>` and `<VideoClicks>` whenever the associated tracking event occurs in the InLine Linear Ad that is served.
+동영상 플레이어는 게재되는 InLine 선형 광고에서 관련 추적 이벤트가 발생할 때마다 `<TrackingEvents>`및 `<VideoClick>`의 래퍼 요소에 제공된 각 추적 URI에 요청을 보내야합니다.
 
 Please see section 2.3.1.7 for details about tracking Linear creative.
 
@@ -42,7 +41,7 @@ The Wrapper `<Creative>` element may contain up to one `<NonLinearAds>` element.
 **Important Implementation Note**
 > NonLinear resource elements are removed from the Wrapper format in VAST 3.0. While NonLinear resource files may have rarely, if ever, been provided in a Wrapper response, this change is significant and should be noted.
 
-Each <NonLinear> Wrapper element may be structured for tracking purposes, used for tracking the Inline NonLinear response served subsequent to the Wrapper. The <NonLinearAds> element for a Wrapper may be structured as illustrated in the following diagram.
+Each `<NonLinear>` Wrapper element may be structured for tracking purposes, used for tracking the Inline NonLinear response served subsequent to the Wrapper. The `<NonLinearAds>` element for a Wrapper may be structured as illustrated in the following diagram.
 
 ![NonLinear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.5.png?raw=true)
 
