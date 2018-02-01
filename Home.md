@@ -74,3 +74,5 @@
 2.4 [General VAST Requirements](https://github.com/gmyou/video/wiki/General-VAST-Requirements#general-vast-requirements)
 
 2.4.1.* [Wrapper Chain and Multiple Ad Management Using Attributes](https://github.com/gmyou/video/wiki/Wrapper-Chain-and-Multiple-Ad-Management-Using-Attributes#wrapper-chain-and-multiple-ad-management-using-attributes)
+
+2.4.2 Error Reporting
