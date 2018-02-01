@@ -1,5 +1,5 @@
 # Linear Ad Format
-The most common type of video advertisement trafficked in the industry is a “linear ad”, which is an ad that displays in the same area as the content but not at the same time as the content. In fact, the video player must interrupt the content before displaying a linear ad. Linear ads are often displayed right before the video content plays. This ad position is called a “pre-roll” position. For this reason, a linear ad is often called a “pre-roll.”
+업계에서 가장 많이 사용되는 동영상 광고 유형은 '선형 광고'로, 콘텐츠와 동일한 영역에 표시되지만 콘텐츠와 동시에 표시되지는 않습니다. 사실 동영상 플레이어는 선형 광고를 표시하기 전에 콘텐츠를 중단해야합니다. 선형 광고는 종종 동영상 콘텐츠가 재생되기 직전에 표시됩니다. 이 광고 위치를 '프리 롤'위치라고합니다. 이러한 이유로 선형 광고를 종종 '프리 롤'이라고합니다.
 
 The VAST response structure that represents a Linear Ad is represented in the diagram below.
 
