@@ -11,3 +11,14 @@ The following <Icon> element attributes are required:
 * **xPosition**: The horizontal alignment location (in pixels) that the video player uses to place the top-left
 corner of the icon relative to the ad display area (not necessarily the video player display area). Accepted values are “left,” “right,” or a numeric value (in pixels). A value of “0” (zero) is the leftmost point of the ad display area.
 * **yPosition**: The vertical alignment location (in pixels) that the video player uses to place the top-left corner of the icon relative to the ad display area (not necessarily the video player display area). Accepted values are “top,” “bottom,” or a numeric value (in pixels). A value of “0” (zero) is the topmost point of the ad display area.
+
+The xPosition and yPosition attributes are used to position the icon relative to the display area of the Ad (not necessarily the overall video player display area). If the video player is resized, these values should be used to reposition the icon relative to the new display area of the Ad.
+
+The following `<Icon>` element attributes are optional:
+
+* **apiFramework**: The API needed to execute the Icon creative, if applicable.
+* **offset**: Start time (in HH:MM:SS or HH:MM:SS.mmm format) for when the video player should display
+the icon. The time indicated is offset from when the icon’s associated <Linear> creative is first
+displayed to users.
+* **duration**: The amount of time (in HH:MM:SS or HH:MM:SS.mmm format), for which the video player
+should display the icon. If not present, the video player should display the icon while the ad is displayed or until the user interacts with the ad or the icon.
