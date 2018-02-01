@@ -82,3 +82,7 @@
 2.4.3.3 [Attributes for the `<Icon>` Element](https://github.com/gmyou/video/wiki/Attributes-for-the-Icon-Element#attributes-for-the-icon-element)
 
 2.4.3.5 [Icon Clicks and Tracking](https://github.com/gmyou/video/wiki/Icon-Clicks-and-Tracking#icon-clicks-and-tracking)
+
+2.4.3.5 [Icon Clicks and Tracking](https://github.com/gmyou/video/wiki/Icon-Clicks-and-Tracking#icon-clicks-and-tracking)
+
+2.4.4 [Macros](https://github.com/gmyou/video/wiki/Macros#macros)
