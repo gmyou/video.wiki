@@ -83,4 +83,10 @@
 
 2.4.3.5 [Icon Clicks and Tracking](https://github.com/gmyou/video/wiki/Icon-Clicks-and-Tracking#icon-clicks-and-tracking)
 
-2.4.4 [Macros](https://github.com/gmyou/video/wiki/Macros#macros)
+2.4.4. [Macros](https://github.com/gmyou/video/wiki/Macros#macros)
+
+### 3. [Supporting Other Initiatives in VAST](https://github.com/gmyou/video/wiki/Supporting-Other-Initiatives-in-VAST#supporting-other-initiatives-in-vast)
+
+### 4. [Testing Protocols](https://github.com/gmyou/video/wiki/Testing-Protocols#testing-protocols)
+
+### 5. Migration from VAST 2.0 to 3.0
