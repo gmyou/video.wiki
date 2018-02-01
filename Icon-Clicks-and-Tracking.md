@@ -43,3 +43,22 @@ When multiple icons from more than one icon program is included in a chain of Wr
 
 **Video Player Implementation Note**
 > A video player may not be able to display an Icon but should make every attempt to do so.
+
+### cons in NonLinear and Companion Ads
+The existing VAST elements for `<NonLinearAds>` and `<CompanionAds>` can each include multiple `<NonLinear>` or `<Companion>` elements, respectively, which enables ad servers to include icons with these creative types without using the `<Icon>` element.
+
+The following example of a creative element shows how an industry icon can be implemented for
+NonLinear ads:
+
+```xml
+<Creative>
+  <NonLinearAds>
+    <NonLinear>
+      <!--link to NonLinear creative-->
+    </NonLinear>
+    <NonLinear>
+      <!--link to industry icon--> 
+    </NonLinear>
+  </NonLinearAds> 
+</Creative>
+```
