@@ -1,4 +1,4 @@
-****### Wrapper Chain and Multiple Ad Management Using Attributes
+### Wrapper Chain and Multiple Ad Management Using Attributes
 VAST 응답 체인에서 추가 래퍼에 대한 관문 인 Wrapper는 후속 래퍼가 제공되지 못하도록하거나 후속 래퍼에서 광고를 어떻게 할 것인지 비디오 플레이어에 지시 할 수 있습니다.
 
 예를 들어 래퍼 (Wrapper)는 비디오 플레이어를 광고용 네트워크로 리디렉션 할 수 있습니다. 대상 네트워크에 제공 할 광고가없는 경우 광고용 네트워크로 리디렉션 될 수 있습니다. 그러나 원래 래퍼는 광고 선택을 대상 네트워크로만 제한하려고 할 수 있습니다.
@@ -39,30 +39,30 @@ Please see section 2.3.1.7 for details about tracking Linear creative.
 The Wrapper `<Creative>` element may contain up to one `<NonLinearAds>` element. One or more optional `<NonLinear>` and `<TrackingEvents>` elements may be included.
 
 **Important Implementation Note**
-> NonLinear resource elements are removed from the Wrapper format in VAST 3.0. While NonLinear resource files may have rarely, if ever, been provided in a Wrapper response, this change is significant and should be noted.
+> 비선형 리소스 요소는 VAST 3.0의 래퍼 형식에서 제거됩니다. NonLinear 리소스 파일은 Wrapper 응답으로 제공되는 경우가 거의 없지만이 변경 사항은 중요하므로주의해야합니다.
 
-Each `<NonLinear>` Wrapper element may be structured for tracking purposes, used for tracking the Inline NonLinear response served subsequent to the Wrapper. The `<NonLinearAds>` element for a Wrapper may be structured as illustrated in the following diagram.
+각각의`<NonLinear>`Wrapper 엘리먼트는 추적 목적으로 구조화 될 수 있으며, 래퍼 (Wrapper) 이후에 제공되는 인라인 비선형 응답을 추적하는데 사용됩니다. Wrapper의 '<NonLinearAds>'엘리먼트는 다음 그림과 같이 구성 될 수있다.
 
 ![NonLinear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.5.png?raw=true)
 
-In the Wrapper, the `<NonLinearClickthrough>` element is not included because opening a specified Webpage can only be done in the Inline response. The `<NonLinearClickTracking>` element in the Wrapper is used to track clickthrough activity from the Inline NonLinear creative. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
+래퍼에서 지정된 웹 페이지를 여는 것은 인라인 응답에서만 수행 될 수 있기 때문에 <NonLinearClickthrough> 요소는 포함되지 않습니다. Wrapper의 '<NonLinearClickTracking>'요소는 인라인 비선형 광고 소재의 클릭 연결 액티비티를 추적하는 데 사용됩니다. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
 
-Other tracking events relevant to those in the Inline creative can also be included in the Wrapper response and are used to notify the Wrapper Ad server when specific events occurred. See section 2.3.4.5 for details on tracking NonLinear creative.
+인라인 광고 소재의 관련 추적 이벤트는 래퍼 응답에 포함될 수 있으며 특정 이벤트가 발생할 때 래퍼 광고 서버에 알리는 데 사용됩니다. See section 2.3.4.5 for details on tracking NonLinear creative.
 
 **Video Player Implementation Note**
 > All `<NonLinearAds>` tracking elements in a Wrapper response must be respected. Please review section 2.3.4.5 regarding NonLinear tracking details.
 
 ### Companion Creative Format in Wrapper Ads
-Unlike Linear and NonLinear creative, Companion creative can be served directly within a VAST Wrapper response but may also be used for tracking purposes. When Companion creative are not included in the Wrapper response, only Companion tracking events (which are optional) need to be provided.
+선형 및 비선형 광고 소재와 달리 컴패니언 광고 소재는 VAST 래퍼 응답 내에서 직접 게재 될 수 있지만 추적 용도로 사용될 수도 있습니다. 컴패니언 광고 소재가 래퍼 응답에 포함되지 않은 경우 컴패니언 추적 이벤트 (선택 사항) 만 제공해야합니다.
 
 The structure for a Companion in a Wrapper response that is used for tracking purposes is illustrated in the following diagram.
 
 ![Companion Creative Format in Wrapper Ads](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.6.png?raw=true)
 
-An Inline Companion clickthrough can be tracked in the Wrapper using the `<CompanionClickTracking>` element. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
+`<CompanionClickTracking>'요소를 사용하여 래퍼에서 인라인 컴패니언 클릭 연결을 추적 할 수 있습니다. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
 
 **Ad Server Implementation Note**
-> The `<CompanionClickTracking>` element can be used in a Wrapper to track clicks on InLine Companion creative. However, correct association of the Inline clickthrough to the appropriate Wrapper tracking element may not be an exact match when multiple Companions are offered.
+> `<CompanionClickTracking>`요소는 래퍼에서 사용되어 InLine Companion 광고 소재의 클릭 수를 추적 할 수 있습니다. 그러나 여러 래더 광고가 제공 될 때 적절한 Wrapper 추적 요소에 대한 인라인 클릭 연결의 정확한 연결은 정확하지 않을 수 있습니다.
 
 When multiple Companion creative are included in the Inline response, identifying which Companion clickthrough event should be associated with the Wrapper tracking element can be difficult. The video player may associate Inline Companion clickthrough activity to Wrapper `<CompanionClickTracking>` events at its own discretion. The Companion id attribute may be a useful association if provided, or the video player can match width and height attributes.
 
