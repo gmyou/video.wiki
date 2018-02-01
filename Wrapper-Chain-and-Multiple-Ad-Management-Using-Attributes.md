@@ -13,3 +13,10 @@ When serving an Ad involves a chain of Wrappers, an infinite loop is possible wh
 
 **Video Player Implementation Note**
 > The video player should be aware of infinite Wrapper loops and be prepared to respond either with an `<Error>` or other appropriate action.
+
+### Wrapper Creative
+Since a Wrapper redirects the video player to another server for the Ad, including creative in the Wrapper is optional. In some cases, the Companion creative for an Ad may be included with resource files in the Wrapper, while redirecting the video player to another server for the Inline Linear or NonLinear portion of the Ad.
+
+Creative elements in a Wrapper are typically used to collect tracking information on the InLine creative that are served subsequent to the Wrapper. If the `<Creatives>` element is included in the Wrapper, one or more `<Creative>` elements may be included (but is not required; an empty <Creatives> element is acceptable). At most, each `<Creative>` element may contain one of: `<Linear>`, `<NonLinearAds>`, or `<CompanionAds>`.
+
+Wrapper creative differ from InLine creative. The following sections describe each in detail.
