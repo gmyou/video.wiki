@@ -90,3 +90,9 @@
 ### 4. [Testing Protocols](https://github.com/gmyou/video/wiki/Testing-Protocols#testing-protocols)
 
 ### 5. [Migration from VAST 2.0 to 3.0](https://github.com/gmyou/video/wiki/Migration-from-VAST-2.0-to-3.0#migration-from-vast-20-to-30)
+
+### 6. Human Readable VAST XML Schema
+![](https://github.com/gmyou/video/blob/master/asset/wiki/6-1.png?raw=true)
+![](https://github.com/gmyou/video/blob/master/asset/wiki/6-2.png?raw=true)
+![](https://github.com/gmyou/video/blob/master/asset/wiki/6-3.png?raw=true)
+* 나열된 요소 중 하나가 필요하거나 요소의 요구 사항이 상위 요소가 사용되는지 여부에 따라 다릅니다. 인라인 소재의 경우 Linear, NonLinearAds 또는 CompanionAd의 요소 중 적어도 하나 이상이 필요합니다.
