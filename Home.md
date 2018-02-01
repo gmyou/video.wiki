@@ -70,3 +70,7 @@
 * 2.3.4.2 [Tracking NonLinear Creative](https://github.com/gmyou/video/wiki/Tracking-NonLinear-Creative#tracking-nonlinear-creative)
 
 2.3.5 [Ad Pods](https://github.com/gmyou/video/wiki/Ad-Pods#ad-pods)
+
+2.4 [General VAST Requirements](https://github.com/gmyou/video/wiki/General-VAST-Requirements#general-vast-requirements)
+
+2.4.1.* Wrapper Chain and Multiple Ad Management Using Attributes
