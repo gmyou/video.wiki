@@ -1,18 +1,18 @@
 # NonLinear Ad Format
-Unlike the Linear Ad, the NonLinear Ad (also called an “overlay”) does not interrupt the video content; it is displayed while the video content is playing, usually along the bottom of the video content display area. One or more `<NonLinear>` ads maybe included within a `<NonLinearAds>` element. The structure of a NonLinear Ad is illustrated in the following diagram:
+선형 광고와 달리 NonLinear Ad ( "오버레이"라고도 함)는 동영상 콘텐츠를 방해하지 않습니다. 일반적으로 비디오 내용 표시 영역의 아래쪽을 따라 비디오 내용이 재생되는 동안 표시됩니다. 하나 이상의 <NonLinear> 광고는 '<NonLinearAds>'요소 내에 포함될 수 있습니다. 비선형 광고의 구조는 다음 다이어그램에 설명되어 있습니다.
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.4.png?raw=true)
 
 ## NonLinear Resource Elements
-Each `<NonLinear>` element may have one or more resource elements that may be one of: `<StaticResource>`, `<IFrameResource>` or `<HTMLResource>`. Each resource element provides a CDATA-wrapped URI to the creative file to be displayed and describes the type of media used to deliver it. These resource types are described below:
+각각의 <NonLinear> 요소는 <StaticResource>, <IFrameResource> 또는 <HTMLResource> 중 하나 일 수있는 하나 이상의 자원 요소를 가질 수 있습니다. 각 리소스 요소는 표시 할 광고 소재 파일에 CDATA- 포장 URI를 제공하고이를 전달하는 데 사용 된 미디어 유형을 설명합니다. 이러한 리소스 유형은 다음과 같습니다.
 
-* StaticResource: Describes non-html creative where an attribute for creativeType is used to identify the creative resource platform. The video player uses the creativeType information to determine how to display the resource:
-  * Image/gif, image/jpeg, image/png: displayed using the HTML tag `<img>` and the resource URI as the src attribute.
-  * Application/x-javascript: displayed using the HTML tag `<script>` and the resource URI as the src attribute.
-  * application/x-shockwave-flash: displayed using a FlashTM player
-* IFrameResource: Describes a resource that is an HTML page that can be displayed within an
+* **StaticResource**: creativeType에 대한 속성을 사용하여 광고 소재 리소스 플랫폼을 식별하는 비 -HTML 소재를 설명합니다. 동영상 플레이어는 creativeType 정보를 사용하여 리소스를 표시하는 방법을 결정합니다.:
+  * **Image/gif, image/jpeg, image/png**: displayed using the HTML tag `<img>` and the resource URI as the src attribute.
+  * **Application/x-javascript**: displayed using the HTML tag `<script>` and the resource URI as the src attribute.
+  * **application/x-shockwave-flash**: displayed using a FlashTM player
+* **IFrameResource**: Describes a resource that is an HTML page that can be displayed within an
 Iframe on the publisher’s page.
-* HTMLResource: Describes a “snippet” of HTML code to be inserted directly within the publisher’s
+* **HTMLResource**: Describes a “snippet” of HTML code to be inserted directly within the publisher’s
 HTML page code.
 
 **Video Player Implementation Note**
