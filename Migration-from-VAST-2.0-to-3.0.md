@@ -13,7 +13,7 @@ VAST 3.0-capable ad networks into VAST 3.0-capable player.
   * Design VAST ads to offer a creative that can render well in a VAST2.0 video player,
 expecting that all VAST 3.0 specific functionality will be ignored. Prepare to handle any performance, metric, or other discrepancies caused by a mix of VAST 3.0 and VAST 2.0 implementations.
 
-*Ad servers/networks:**
+**Ad servers/networks:**
 
 * Ad networks that add support for VAST 3.0 should also continue to support VAST 2.0.
 * Ad network that supports VAST 2.0 and do not immediately plan to add support for VAST 3.0 should
@@ -30,7 +30,7 @@ VAST 2.0 but will have to map the XML to VAST 3.0 before sending the response.
 * The exact mechanism by which an ad network exposes the ability to ask for a specific VAST XML
 version by the player is out of scope of this document.
 
-Video Players:
+**Video Players:**
 
 * Video players that add support for VAST 3.0 should also support VAST 2.0.
 * Video players that support VAST 2.0 and do not immediately plan to add support for VAST 3.0 should
