@@ -65,3 +65,14 @@ The following table lists VAST 3.0 error codes and their descriptions.
 | 604 | Couldn’t find Companion resource with supported type. |
 | 900 | Undefined Error. |
 | 901 | General VPAID error. |
+
+### No Ad Response
+When the ad server does not or cannot return an Ad, the VAST response should contain only the root <VAST> element with optional `<Error>` element, as shown below:
+```xml
+<VAST version=”3.0”> <Error>
+<![CDATA[http://adserver.com/noad.gif]> </Error>
+</VAST>
+```
+The VAST `<Error>` element is optional but if included, the video player must send a request to the URI provided when the VAST response returns an empty InLine response after a chain of one or more wrapper ads. If an [ERRORCODE] macro is included, the video player should substitute with error code 303.
+
+Besides the VAST level `<Error>` resource file, no other tracking resource requests are required of the video player in a no-ad response in either the Inline Ad or any Wrapper ads.
