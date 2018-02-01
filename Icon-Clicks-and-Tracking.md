@@ -40,3 +40,6 @@ The video player can use its own business rules to decide which icon to display,
 If no other rules govern the selection of which icon to display, the video player should choose the one closest to the creative. That is, if the `<Icon>` element is included within the Inline Ad, then that icon is the closest to the creative. However, if the Inline Ad contains no <Icon> element, but the last Wrapper Ad in a chain of Wrappers did contain the `<Icon>` element, then the icon from that last Wrapper Ad is the one closest to the creative.
 
 When multiple icons from more than one icon program is included in a chain of Wrapper ads, the video player must decide which icon from each program should be displayed. Again, the video player can use its own business rules; however, the icons must not overlap each other. If all program icons use the same `xPosition` and `yPosition` values, the video player can use `width` and `height` attribute values to offset coordinates relative to the display area of the Ad creative.
+
+**Video Player Implementation Note**
+> A video player may not be able to display an Icon but should make every attempt to do so.
