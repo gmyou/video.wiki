@@ -24,7 +24,7 @@ Wrapper의 크리에이티브 요소는 일반적으로 Wrapper 이후에 제공
 Wrapper creative differ from InLine creative. The following sections describe each in detail.
 
 ### Linear Creative Format within a Wrapper
-래퍼 선형 소재와 인라인 소재의 가장 중요한 차이점은 래퍼 선형 소재에 미디어 파일이 없음을들 수 있습니다. 래퍼 선형 소재에서 허용되는 요소는 '<VideoClick> 및 <TrackingEvents>뿐입니다. 이러한 추적 요소를 사용하면 래퍼 다음에 게재되는 인라인 선형 소재에서 발생하는 모든 이벤트에 대해 래퍼에서 추적 데이터를 수집 할 수 있습니다.
+래퍼 선형 소재와 인라인 소재의 가장 중요한 차이점은 래퍼 선형 소재에 미디어 파일이 없음을들 수 있습니다. 래퍼 선형 소재에서 허용되는 요소는 `<VideoClick>` 및 `<TrackingEvents>`뿐입니다. 이러한 추적 요소를 사용하면 래퍼 다음에 게재되는 인라인 선형 소재에서 발생하는 모든 이벤트에 대해 래퍼에서 추적 데이터를 수집 할 수 있습니다.
 
 A Linear creative in a VAST Wrapper is structured as illustrated in the following diagram:
 
@@ -41,11 +41,11 @@ The Wrapper `<Creative>` element may contain up to one `<NonLinearAds>` element.
 **Important Implementation Note**
 > 비선형 리소스 요소는 VAST 3.0의 래퍼 형식에서 제거됩니다. NonLinear 리소스 파일은 Wrapper 응답으로 제공되는 경우가 거의 없지만이 변경 사항은 중요하므로주의해야합니다.
 
-각각의`<NonLinear>`Wrapper 엘리먼트는 추적 목적으로 구조화 될 수 있으며, 래퍼 (Wrapper) 이후에 제공되는 인라인 비선형 응답을 추적하는데 사용됩니다. Wrapper의 '<NonLinearAds>'엘리먼트는 다음 그림과 같이 구성 될 수있다.
+각각의`<NonLinear>`Wrapper 엘리먼트는 추적 목적으로 구조화 될 수 있으며, 래퍼 (Wrapper) 이후에 제공되는 인라인 비선형 응답을 추적하는데 사용됩니다. Wrapper의 `<NonLinearAds>`엘리먼트는 다음 그림과 같이 구성 될 수있다.
 
 ![NonLinear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.5.png?raw=true)
 
-래퍼에서 지정된 웹 페이지를 여는 것은 인라인 응답에서만 수행 될 수 있기 때문에 <NonLinearClickthrough> 요소는 포함되지 않습니다. Wrapper의 '<NonLinearClickTracking>'요소는 인라인 비선형 광고 소재의 클릭 연결 액티비티를 추적하는 데 사용됩니다. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
+래퍼에서 지정된 웹 페이지를 여는 것은 인라인 응답에서만 수행 될 수 있기 때문에 <NonLinearClickthrough> 요소는 포함되지 않습니다. Wrapper의 `<NonLinearClickTracking>`요소는 인라인 비선형 광고 소재의 클릭 연결 액티비티를 추적하는 데 사용됩니다. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
 
 인라인 광고 소재의 관련 추적 이벤트는 래퍼 응답에 포함될 수 있으며 특정 이벤트가 발생할 때 래퍼 광고 서버에 알리는 데 사용됩니다. See section 2.3.4.5 for details on tracking NonLinear creative.
 
@@ -64,18 +64,18 @@ The structure for a Companion in a Wrapper response that is used for tracking pu
 **Ad Server Implementation Note**
 > `<CompanionClickTracking>`요소는 래퍼에서 사용되어 InLine Companion 광고 소재의 클릭 수를 추적 할 수 있습니다. 그러나 여러 래더 광고가 제공 될 때 적절한 Wrapper 추적 요소에 대한 인라인 클릭 연결의 정확한 연결은 정확하지 않을 수 있습니다.
 
-When multiple Companion creative are included in the Inline response, identifying which Companion clickthrough event should be associated with the Wrapper tracking element can be difficult. The video player may associate Inline Companion clickthrough activity to Wrapper `<CompanionClickTracking>` events at its own discretion. The Companion id attribute may be a useful association if provided, or the video player can match width and height attributes.
+인라인 응답에 여러 컴패니언 광고 소재가 포함되어있는 경우 컴패니언 클릭 스루 이벤트를 래퍼 추적 요소와 연결해야하는지 식별하는 것은 어려울 수 있습니다. 동영상 플레이어는 자체 재량에 따라 인라인 컴패니언 클릭 연결 액티비티를 래퍼 `<CompanionClickTracking>`이벤트에 연결할 수 있습니다. 컴패니언 id 속성은 제공된 경우 유용한 연결이거나 동영상 플레이어가 `width` 및 `height` 속성과 일치 할 수 있습니다.
 
 **Video Player Implementation Note**
-> The video player must attempt to associate Inline Companion clickthrough activity with appropriate `<CompanionClickTracking>` elements in the Wrapper if provided. Methods for association are at the video player’s discretion.
+> 동영상 플레이어는 인라인 컴패니언 클릭 연결 액티비티와 래퍼의 적절한 `<CompanionClickTracking>`요소를 연결해야합니다. 연결 방법은 동영상 플레이어의 재량에 달려 있습니다.
 
-The structure for a VAST Wrapper response that serves Companion creative directly within the Wrapper is identical to the structure for an Inline VAST response and is illustrated in section 2.3.3.1.
+래퍼 내에서 컴패니언 광고 소재를 직접 게재하는 VAST 래퍼 응답 구조는 인라인 VAST 응답 구조와 동일하며 2.3.3.1 절에 설명되어 있습니다.
 
-When the video player displays a Companion Ad from creative that was provided directly within the `<Wrapper>` element, the video player should track the Companion Ad the same way it would track an Ad provided in an `<InLine>` element.
+동영상 플레이어가 `<Wrapper>`요소 내에 직접 제공된 광고 소재의 컴패니언 광고를 표시하면 동영상 플레이어는 `<InLine>`요소에서 제공 한 광고를 추적하는 것과 같은 방식으로 컴패니언 광고를 추적해야합니다.
 
 ### Wrapper Conflict Management and Precedence
-When Companion creative are included directly in the Wrapper response, conflict may occur. In a VAST Ad, whether served with multiple Wrappers or in one Inline response, all creative offered is intended to be part of the same creative concept, and the video player should attempt to display all creative presented in the response (or in a chain of responses). However, when conflict occurs, the video player should favor creative offered closest to the Inline response.
+컴패니언 광고 소재가 래퍼 응답에 직접 포함되면 충돌이 발생할 수 있습니다. VAST 광고에서 여러 래퍼 또는 하나의 인라인 응답이 제공되는지 여부에 상관없이 모든 광고 소재는 동일한 소재 개념의 일부로 제공되며 동영상 플레이어는 응답에 표시된 모든 광고 소재를 표시해야합니다 (또는 응답). 그러나 충돌이 발생하면 동영상 플레이어는 인라인 응답과 가장 가까운 광고 소재를 선호해야합니다.
 
-For example, if a Wrapper contains Companion creative and the Inline response also contains Companion creative, the Companion creative in the Inline response should be selected (unless both creative can be displayed without conflict).
+예를 들어 래퍼에 컴패니언 광고 소재가 포함되어 있고 인라인 응답에 컴패니언 광고 소재가 포함되어있는 경우 두 광고 소재가 충돌없이 표시 될 수없는 경우 인라인 응답의 컴패니언 광고 소재를 선택해야합니다.
 
-In another example, if the Inline response is absent of any Companion creative but two or more Wrappers contain Companion creative, then creative for the Wrapper served closest to the Inline response should be favored. However, if multiple creative can be served without conflict, the video player should attempt to display whatever creative it can.
+다른 예에서 인라인 응답에 컴패니언 광고 소재가 없지만 둘 이상의 래퍼에 컴패니언 광고 소재가 포함 된 경우 인라인 응답과 가장 근접한 래퍼 광고가 우선되어야합니다. 그러나 여러 광고 소재가 충돌없이 게재 될 수있는 경우 동영상 플레이어는 가능한 모든 광고 소재를 표시하려고 시도해야합니다.
