@@ -20,3 +20,30 @@ Since a Wrapper redirects the video player to another server for the Ad, includi
 Creative elements in a Wrapper are typically used to collect tracking information on the InLine creative that are served subsequent to the Wrapper. If the `<Creatives>` element is included in the Wrapper, one or more `<Creative>` elements may be included (but is not required; an empty <Creatives> element is acceptable). At most, each `<Creative>` element may contain one of: `<Linear>`, `<NonLinearAds>`, or `<CompanionAds>`.
 
 Wrapper creative differ from InLine creative. The following sections describe each in detail.
+
+### Linear Creative Format within a Wrapper
+The most important difference between a Wrapper Linear creative and an Inline one is that a Wrapper Linear creative is absent of any media files. The only elements allowed in a Wrapper Linear creative are `<VideoClicks>` and `<TrackingEvents>`. These tracking elements enable tracking data to be collected at the Wrapper for any events that occur in the Inline Linear creative that is served following the Wrapper.
+
+A Linear creative in a VAST Wrapper is structured as illustrated in the following diagram:
+
+![Linear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.4.png?raw=true)
+
+**Video Player Implementation Note**
+The video player must send requests to each of the tracking URIs provided in the Wrapper elements under `<TrackingEvents>` and `<VideoClicks>` whenever the associated tracking event occurs in the InLine Linear Ad that is served.
+
+Please see section 2.3.1.7 for details about tracking Linear creative.
+
+### NonLinear Creative Format within a Wrapper
+The Wrapper `<Creative>` element may contain up to one `<NonLinearAds>` element. One or more optional `<NonLinear>` and `<TrackingEvents>` elements may be included.
+
+**Important Implementation Note**
+> NonLinear resource elements are removed from the Wrapper format in VAST 3.0. While NonLinear resource files may have rarely, if ever, been provided in a Wrapper response, this change is significant and should be noted.
+
+Each <NonLinear> Wrapper element may be structured for tracking purposes, used for tracking the Inline NonLinear response served subsequent to the Wrapper. The <NonLinearAds> element for a Wrapper may be structured as illustrated in the following diagram.
+
+![NonLinear Creative Format within a Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.5.png?raw=true)
+
+In the Wrapper, the `<NonLinearClickthrough>` element is not included because opening a specified Webpage can only be done in the Inline response. The `<NonLinearClickTracking>` element in the Wrapper is used to track clickthrough activity from the Inline NonLinear creative. See section 2.2.5.2 for details about when to use the clickthrough and click-tracking elements.
+
+Other tracking events relevant to those in the Inline creative can also be included in the Wrapper response and are used to notify the Wrapper Ad server when specific events occurred. See section 2.3.4.5 for details on tracking NonLinear creative.
+
