@@ -1,7 +1,10 @@
 ### Wrapper Chain and Multiple Ad Management Using Attributes
-As a gateway to additional Wrappers in a chain of VAST responses, the Wrapper is in a position to prevent subsequent Wrappers from being served or to instruct the video player on what to do with the ads in subsequent Wrappers.
-For example, a Wrapper may redirect the video player to a network for the Ad. If the target network has no ads to offer, it may redirect to yet another network for the Ad. However, the originating Wrapper may want to limit Ad selection to only the target network.
-In another example, a Wrapper may represent an Ad in a Pod of ads and may want to allow only one Ad to fill its place in the Pod. Or in the case of a no-ad response, the Wrapper may provide instruction for how to select from additional ads to fill the empty opportunity placement.
+VAST 응답 체인에서 추가 래퍼에 대한 관문 인 Wrapper는 후속 래퍼가 제공되지 못하도록하거나 후속 래퍼에서 광고를 어떻게 할 것인지 비디오 플레이어에 지시 할 수 있습니다.
+
+예를 들어 래퍼 (Wrapper)는 비디오 플레이어를 광고용 네트워크로 리디렉션 할 수 있습니다. 대상 네트워크에 제공 할 광고가없는 경우 광고용 네트워크로 리디렉션 될 수 있습니다. 그러나 원래 래퍼는 광고 선택을 대상 네트워크로만 제한하려고 할 수 있습니다.
+
+또 다른 예에서 래퍼는 광고 모음에 광고를 표시 할 수 있으며 하나의 광고 만 광고 모음에서 해당 위치를 채울 수 있도록 할 수 있습니다. 또는 광고 응답이없는 경우 래퍼는 빈 광고 게재 위치를 채우기 위해 추가 광고를 선택하는 방법에 대한 지침을 제공 할 수 있습니다.
+
 Wrapper chain and multiple Ad management is handled with three attributes for the `<Wrapper>` element in VAST:
 
 * followAdditonalWrappers: a Boolean value that identifies whether subsequent wrappers after a requested VAST response is allowed. If false, any Wrappers received (i.e. not an Inline VAST response) should be ignored. Otherwise, VAST Wrappers received should be accepted.
