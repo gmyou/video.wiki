@@ -1,0 +1,2 @@
+### Attributes for the `<Icon>` Element
+The `<Icons>` element was designed to support multiple industry initiatives that involve icons. The most prevalent initiative at the release of VAST 3.0 was the AdChoices program in the US. However, other programs exist and future programs may develop.
