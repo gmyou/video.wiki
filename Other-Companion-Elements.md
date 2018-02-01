@@ -1,7 +1,7 @@
 ## Other Companion Elements
 The following elements are optional under the <Companion> element:
 * **AltText**: used to provide an image description that displays when a user mouses over the Companion creative
-* **CompanionClickThrough**: provides a URL to an advertiser-related page when the user clicks the ad; only necessary for static resource files that lack technology to provide a clickthrough
+* **CompanionClickThrough**: 사용자가 광고를 클릭 할 때 광고주 관련 페이지에 대한 URL을 제공합니다. 클릭 스루 기술을 제공하지 않는 정적 리소스 파일에만 필요합니다.
 * **CompanionClickTracking**: used to track Companion clickthroughs
 * **TrackingEvents**: a container for the <Tracking> element used to track defined metrics defined by
 the event attribute
