@@ -25,14 +25,14 @@ Or alternately:
 The .mmm extension for milliseconds should be used whenever possible to avoid stopping the creative
 prematurely.
 
-A `<MediaFiles>` element may contain multiple `<MediaFile>` elements (described in the next section), each of which must be of the duration defined in the Linear duration element. Minor variations resulting from the transcoding process are acceptable.
+<MediaFiles> 요소에는 여러 가지 <MediaFile> 요소가 포함될 수 있으며 각 요소는 서로 다른 기술이나 장치에 가장 적합합니다. 광고가 여러 동영상 플랫폼에 게재 될 수있는 경우 하나의 플랫폼 (예 : 기기)이 다른 플랫폼에서 필요로하는 형식과 다른 형식으로 미디어 파일을 필요로 할 수 있습니다. 특히, 서로 다른 장치는 서로 다른 인코딩 및 컨테이너와 다른 비트 전송률로 비디오 파일을 표시 할 수 있습니다.
 
 ## The <MediaFiles> Element
-The `<MediaFiles>` element is a container for one or more `<MediaFile>` elements, each of which contains a CDATA-wrapped URI to the media file to be downloaded or streamed for the Linear creative. Linear creative are typically video files, but static images may also be used.
+'<MediaFiles>'요소는 하나 이상의 '<MediaFile>'요소를 담는 컨테이너이며, 각 요소는 선형 파일 용으로 다운로드되거나 스트리밍 될 미디어 파일에 CDATA가 래핑 된 URI를 포함합니다. 선형 소재는 일반적으로 동영상 파일이지만 정적 이미지도 사용할 수 있습니다.
 
-A `<MediaFiles>` element may contain multiple `<MediaFile>` elements, each one best suited to a different technology or device. When an ad may be served to multiple video platforms, one platform (i.e. device) may need the media file in a different format than what another platform needs. More specifically, different devices are capable of displaying video files with different encodings and containers, and at different bitrates.
+`<MediaFiles>`엘리먼트는 여러가지`<MediaFile>`엘리먼트를 포함 할 수있다. 각각의 엘리먼트는 다른 기술이나 디바이스에 가장 적합하다. 광고가 여러 동영상 플랫폼에 게재 될 수있는 경우 하나의 플랫폼 (예 : 기기)이 다른 플랫폼에서 필요로하는 형식과 다른 형식으로 미디어 파일을 필요로 할 수 있습니다. 특히, 서로 다른 장치는 서로 다른 인코딩 및 컨테이너와 다른 비트 전송률로 비디오 파일을 표시 할 수 있습니다.
 
-Thus, for ads delivered cross-platform, the VAST document usually contains multiple alternative `<MediaFile>` elements, each with different container-codec versions and at a few different bitrates. Only the media file best matched to the video player system should be displayed. The creative content should be the same for each media file.
+따라서 플랫폼 간 전달 광고의 경우 VAST 문서에는 대개 다른 컨테이너 - 코덱 버전과 몇 가지 비트 전송률로 된 여러 대체 '<MediaFile>'요소가 포함되어 있습니다. 비디오 플레이어 시스템과 가장 일치하는 미디어 파일 만 표시되어야합니다. 창의적인 콘텐츠는 각 미디어 파일에 대해 동일해야합니다.
 
 **Ad Server Implementation Note**
 > For ads to be delivered cross-platform, the ad server should return a VAST response containing multiple alternative `<MediaFile>` elements, each with different container- codec versions and at a few different bitrates.
