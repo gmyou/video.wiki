@@ -77,4 +77,6 @@
 
 2.4.2 [Error Reporting](https://github.com/gmyou/video/wiki/Error-Reporting#error-reporting)
 
-2.4.3 Industry Icon Support
+2.4.3 [Industry Icon Support](https://github.com/gmyou/video/wiki/Industry-Icon-Support#industry-icon-support)
+
+2.4.3.3 [Attributes for the `<Icon>` Element](https://github.com/gmyou/video/wiki/Attributes-for-the-Icon-Element#attributes-for-the-icon-element)
