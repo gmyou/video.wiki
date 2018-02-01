@@ -1,3 +1,5 @@
+# VAST Terminology
+
 As the video advertising industry has evolved, certain terminology has gained widespread adoption. The following definitions represent some of that terminology as it relates to video ad serving discussed in this document.
 
 **Ad Pod**: An ad Pod is sequence of Linear ads played back-to-back, like a commercial break with multiple ad spots on TV.
