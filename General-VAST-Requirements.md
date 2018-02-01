@@ -25,12 +25,16 @@ The structure of a Wrapper Ad is illustrated in the diagram below. Dotted lines 
 ![General Wrapper Structure](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.1.png?raw=true)
 
 Directly under the <Wrapper> element are three required elements:
-* `<AdSystem>`: The name of the system serving the VAST Wrapper response; the attribute version can be used to identify the VAST version used by the system
-* `<Impression>`: Contains a URI to a tracking resource that is requested when the Inline Ad is displayed
-* `<VASTAdTagURI>`: The redirecting URI to the next VAST response Three optional elements are also available:
+* `<AdSystem>`: VAST 래퍼 응답을 제공하는 시스템의 이름. 속성 버전은 시스템에서 사용하는 VAST 버전을 식별하는 데 사용할 수 있습니다.
+* `<Impression>`: 인라인 광고가 표시 될 때 요청되는 추적 리소스에 대한 URI를 포함합니다.
+* `<VASTAdTagURI>`: URI를 다음 VAST 응답으로 리디렉션
+
+Three optional elements are also available:
+
 * `<Creatives>`: Contains a creative element, which describe the Wrapper Ad creative
-* `<Error>`: A URI to a tracking resource that is requested when an error has occurred either in the
-Wrapper itself, any subsequent Wrappers, or in the final Inline Ad.
-* `<Extensions>`: A custom XML extension; when used, a custom element should be nested under
-`<Extensions>` to help separate custom XML elements from VAST elements. The following example includes a custom xml element within the Extensions element.
+* `<Error>`: 오류가 발생했을 때 요청 된 추적 리소스에 대한 URI입니다.
+래퍼 자체, 후속 래퍼 또는 최종 인라인 광고
+* `<Extensions>`: 사용자 정의 XML 확장. 사용시 맞춤 요소는 아래에 중첩되어야합니다.
+`<Extensions>`를 사용하여 사용자 정의 XML 요소와 VAST 요소를 구분할 수 있습니다. 다음 예제에서는 Extension 요소 내에 사용자 정의 xml 요소를 포함합니다.
+
 `<Extensions> <CustomXML>...</CustomXML></Extensions>`
