@@ -8,12 +8,12 @@
 
 ![](https://github.com/gmyou/video/blob/master/asset/wiki/2.3.5.1.png?raw=true)
 
-A Pod of ads is intended to be played in sequence and in its entirety. In this format, a VAST response can contain only one Ad Pod. Stand-alone ads can be considered part of an “ad buffet” from which a video player can choose as many or as few ads as needed in a given circumstance. Stand-alone ads may be provided as a secondary choice when the Ad Pod cannot play or when a particular Ad in the Pod cannot play. When an Ad Pod follows a Wrapper, attributes can be used to managed which ads should be played and are described in section 2.4.1.2
+광고 모음은 순서대로 재생되도록되어 있습니다. 이 형식에서는 VAST 응답에 하나의 광고 모음 만 포함될 수 있습니다. 독립형 광고는 동영상 플레이어가 특정 상황에서 필요한만큼의 광고를 선택할 수있는 '광고 뷔페'의 일부로 간주 될 수 있습니다. 광고 포드를 재생할 수 없거나 포드의 특정 광고가 재생할 수없는 경우 독립 실행 형 광고가 보조 선택 사항으로 제공 될 수 있습니다. 광고 포드가 래퍼를 따르는 경우 속성을 사용하여 어떤 광고를 재생해야하는지 관리 할 수 있으며 2.4.1.2 절에 설명되어 있습니다.
 
-When the Ad Pod is served as a singular Inline response (without a Wrapper), playing the Pod or selecting one or more stand-alone ads from the buffet is left to the video player’s discretion and may involve instructions passed to the player by mechanisms outside of the scope of VAST. The IAB VMAP guideline includes such an option. See section 3.1 and the IAB VMAP guideline document for more information.
+광고 포드가 단 하나의 인라인 응답으로 제공되는 경우 (래퍼가없는 경우) 포드를 재생하거나 뷔페에서 하나 이상의 독립 실행 형 광고를 선택하는 것은 동영상 플레이어의 재량에 달려 있으며 외부 메커니즘에 의해 플레이어에게 전달되는 지침이 필요할 수 있습니다 VAST의 범위. IAB VMAP 가이드 라인에는 이러한 옵션이 포함되어 있습니다. 자세한 내용은 3.1 및 IAB VMAP 지침 문서를 참조하십시오.
 
 ## Playing a Pod of Ads
-When electing to play a Pod of ads returned by the ad server, the video player should play the ads in the Pod in the prescribed sequence and should play as many of the ads as possible. The player may elect not to play all of the ads (truncating the Pod from the end) if either: the ads cannot be played because they cannot physically fit into the stream (such as when time is limited in a live stream) or if the entire Pod of ads returned by the ad server violated any limits specified by the calling video player (i.e. number of ads to return, or maximum Pod duration).
+광고 서버에서 반환 한 광고 모음을 재생하도록 선택하면 동영상 플레이어는 지정된 순서대로 광고 모음에서 광고를 재생해야하며 최대한 많은 광고를 재생해야합니다. 플레이어는 광고가 실제로 스트림에 맞지 않아서 (예 : 실시간 스트림에서 시간 제한이있는 경우) 광고를 재생할 수 없거나 광고를 재생할 수없는 경우 광고를 재생하지 않도록 선택할 수 있습니다. 광고 서버에서 반환 한 광고의 전체 모음이 호출하는 동영상 플레이어에서 지정한 모든 제한 (즉, 반환 할 광고 수 또는 최대 광고 모음 기간)을 위반했습니다.
 
 When an Ad Pod is the result of following a VAST `<Wrapper>` the same impression and tracking URIs in the VAST `<Wrapper>` are called as each Ad is played in the Pod.
 
@@ -21,7 +21,7 @@ Should an Ad in a Pod fail to play after a “no ad” response from a secondary
 
 ## Ad Pod Example
 
-In the following VAST example, the first three `<Ad>` elements form the Pod; the last two are stand-alone ads. The video player must choose between displaying the three-ad Pod, or one or more of the standalone ads. Within the VAST response, the three elements of the Pod need not appear in the right order or back to back, but the video player must find and display Pod ads sequentially.
+다음의 VAST 예제에서는 처음 세 개의 `<Ad>` 요소가 Pod를 구성합니다. 마지막 두 광고는 독립형 광고입니다. 동영상 플레이어는 3 개의 광고 모음 또는 하나 이상의 독립형 광고를 표시할지 선택해야합니다. VAST 응답에서 포드의 세 요소는 올바른 순서로 표시되거나 뒤로 등락 될 필요는 없지만 비디오 플레이어는 포드 광고를 순서대로 찾아서 표시해야합니다.
 ```xml
 <VAST>
   <Ad sequence=1>...</Ad>
