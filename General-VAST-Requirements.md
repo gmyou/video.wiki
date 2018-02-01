@@ -22,4 +22,15 @@ A VAST Wrapper is used to redirect the video player to a secondary location for 
 
 The structure of a Wrapper Ad is illustrated in the diagram below. Dotted lines show optional elements.
 
-![General Wrapper Structure]()
+![General Wrapper Structure](https://github.com/gmyou/video/blob/master/asset/wiki/2.4.1.1.png?raw=true)
+
+Directly under the <Wrapper> element are three required elements:
+* `<AdSystem>`: The name of the system serving the VAST Wrapper response; the attribute version can be used to identify the VAST version used by the system
+* `<Impression>`: Contains a URI to a tracking resource that is requested when the Inline Ad is displayed
+* `<VASTAdTagURI>`: The redirecting URI to the next VAST response Three optional elements are also available:
+* `<Creatives>`: Contains a creative element, which describe the Wrapper Ad creative
+* `<Error>`: A URI to a tracking resource that is requested when an error has occurred either in the
+Wrapper itself, any subsequent Wrappers, or in the final Inline Ad.
+* `<Extensions>`: A custom XML extension; when used, a custom element should be nested under
+`<Extensions>` to help separate custom XML elements from VAST elements. The following example includes a custom xml element within the Extensions element.
+`<Extensions> <CustomXML>...</CustomXML></Extensions>`
