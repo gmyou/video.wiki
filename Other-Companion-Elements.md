@@ -12,9 +12,9 @@ that is a Boolean value for identifying whether the <AdParameters> value is xml 
 VAST 3.0에서 '<CompanionAds>'요소의 필수 속성은 여러 컴패니언이 제공 될 때 표시 할 컴패니언 광고 소재와 컴패니언 광고 소재없이 광고를 표시 할 수 있는지 여부에 대한 정보를 제공합니다. required 값은 all, any 또는 none의 세 가지 값 중 하나 일 수 있습니다.
 The expected behavior for displaying Companion ads depends on the following values:
 
-* **all**: the video player must attempt to display the contents for all `<Companion>` elements provided; if all Companion creative cannot be displayed, the Ad should be disregarded and the ad server should be notified using the `<Error>` element
-* **any**: the video player must attempt to display content from at least one of the `<Companion>` elements provided (i.e. display the one with dimensions that best fit the page); if none of the Companion creative can be displayed, the Ad should be disregarded and the ad server should be notified using the `<Error>` element
-* none: the video player may choose to not display any of the Companion creative, but is not restricted from doing so; the ad server may use this option when the advertiser prefers that the master ad be displayed with or without the Companion creative
+* **all**: 비디오 플레이어는 제공된 모든 <Companion> 요소에 대한 내용을 표시하려고 시도해야합니다. 모든 컴패니언 광고 소재를 표시 할 수없는 경우 광고를 무시하고 광고 서버에 '<Error>'요소를 사용하여 알림을 보내야합니다
+* **any**: 동영상 플레이어는 제공된 <Companion> 요소 중 적어도 하나의 콘텐츠를 표시해야합니다 (즉, 페이지에 가장 적합한 크기로 표시). 컴패니언 광고 소재를 표시 할 수없는 경우 광고를 무시하고 광고 서버에 '<Error>'요소를 사용하여 알림을 보내야합니다
+* **none**: 동영상 플레이어는 컴패니언 광고 소재를 표시하지 않도록 선택할 수 있지만 제한적이지는 않습니다. 광고 서버는 마스터 광고가 컴패니언 광고 소재와 함께 또는없이 표시되도록 광고주가 선호하는 경우이 옵션을 사용할 수 있습니다
 
 제공되지 않으면 비디오 플레이어는`<Companion> '요소 중 하나 또는 모두의 내용을 표시하도록 선택할 수 있습니다. 컴패니언이 표시되는 모든 경우에 동영상 플레이어는 선형 또는 비선형 마스터 소재와 동시에 컴패니언 광고 소재를 표시해야합니다.
 
