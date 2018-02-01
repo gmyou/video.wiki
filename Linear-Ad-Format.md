@@ -35,40 +35,40 @@ prematurely.
 따라서 플랫폼 간 전달 광고의 경우 VAST 문서에는 대개 다른 컨테이너 - 코덱 버전과 몇 가지 비트 전송률로 된 여러 대체 '<MediaFile>'요소가 포함되어 있습니다. 비디오 플레이어 시스템과 가장 일치하는 미디어 파일 만 표시되어야합니다. 창의적인 콘텐츠는 각 미디어 파일에 대해 동일해야합니다.
 
 **Ad Server Implementation Note**
-> For ads to be delivered cross-platform, the ad server should return a VAST response containing multiple alternative `<MediaFile>` elements, each with different container- codec versions and at a few different bitrates.
+> 광고가 교차 플랫폼으로 게재되게하려면 광고 서버는 서로 다른 컨테이너 코덱 버전 및 몇 가지 서로 다른 비트 전송률을 가진 여러 대체 '<MediaFile>'요소가 포함 된 VAST 응답을 반환해야합니다.
 
-The `<MediaFile>` element also has several attributes that the video player uses to select a media file to display to the user. The video player must choose only one media file to display, and should choose the one that will display best to the user on his or her device and with the devices existing capabilities (video decoder, network connection, etc.).
+`<MediaFile>`요소는 비디오 플레이어가 미디어 파일을 선택하여 사용자에게 보여줄 수있는 몇 가지 속성을 가지고있다. 비디오 플레이어는 표시 할 미디어 파일을 하나만 선택해야하며 장치에서 사용자에게 가장 잘 표시되는 장치와 장치의 기존 기능 (비디오 디코더, 네트워크 연결 등)을 선택해야합니다.
 
 ## Media File Attributes
 The following attributes are available for the <MediaFile> element. 
 
 Required Attributes:
 
-* delivery: either “progressive” for progressive download protocols (such as HTTP) or “streaming” for streaming protocols.
-* type: MIME type for the file container. Popular MIME types include, but are not limited to “video/x- flv” for Flash Video and “video/mp4” for MP4
-* *width: the native width of the video file, in pixels
-* *height: the native height of the video file, in pixels
+* **delivery**: either “progressive” for progressive download protocols (such as HTTP) or “streaming” for streaming protocols.
+* **type**: MIME type for the file container. Popular MIME types include, but are not limited to “video/x- flv” for Flash Video and “video/mp4” for MP4
+* ***width**: the native width of the video file, in pixels
+* ***height**: the native height of the video file, in pixels
 
 
 *For media files that have no width and height (such as with an audio-only file), values of “0” are acceptable.
 
 Optional Attributes:
 
-* codec: the codec used to encode the file which can take values as specified by RFC 4281: http://tools.ietf.org/html/rfc4281
-* id: an identifier for the media file
-* bitrate or minBitrate and maxBitrate: for progressive load video, the bitrate value specifies the
-average bitrate for the media file; otherwise the minBitrate and maxBitrate can be used together to
-specify the minimum and maximum bitrates for streaming videos
-* scalable: identifies whether the media file is meant to scale to larger dimensions
-* maintainAspectRatio: a Boolean value that indicates whether aspect ratio for media file
-dimensions should be maintained when scaled to new dimensions
-* apiFramework: identifies the API needed to execute an interactive media file
+* **codec**: the codec used to encode the file which can take values as specified by RFC 4281: http://tools.ietf.org/html/rfc4281
+* **id**: an identifier for the media file
+* **bitrate or minBitrate and maxBitrate**: 점진적로드 비디오의 경우 비트 전송률 값은
+미디어 파일의 평균 비트 레이트; 그렇지 않으면 minBitrate와 maxBitrate를 함께 사용하여
+스트리밍 비디오의 최소 및 최대 비트 전송률 지정
+* **scalable**: identifies whether the media file is meant to scale to larger dimensions
+* **maintainAspectRatio**:미디어 파일의 종횡비를 표시할지 여부를 나타내는 부울 값
+치수는 새 치수로 조정할 때 유지되어야합니다.
+* **apiFramework**: identifies the API needed to execute an interactive media file
 
 **Video Player Implementation Note**
  
-> Multiple media files are often included in creative elements in order to ensure that at least one of the files can display most optimally to the user. The video player is required to choose only one <MediaFile> element to display, and should choose the one that will display best to the user on his or her device.
+> 적어도 하나의 파일이 사용자에게 가장 최적으로 표시 될 수 있도록 여러 미디어 파일이 광고 소재 요소에 포함되는 경우가 있습니다. 비디오 플레이어는 표시 할 <MediaFile> 요소를 하나만 선택해야하며 자신의 장치에서 사용자에게 가장 잘 보이는 요소를 선택해야합니다.
 
-> Some video players may only look at the first media file available and disregard the creative when it can’t be displayed, but the first media file provided may not be most appropriate media file for display to the user. The video player should poll all media files before choosing one to display.
+> 일부 동영상 플레이어는 사용 가능한 첫 번째 미디어 파일 만보고 표시 할 수없는 경우 광고 소재를 무시하지만 제공되는 첫 번째 미디어 파일은 사용자에게 표시하기에 가장 적합한 미디어 파일이 아닐 수 있습니다. 비디오 플레이어는 표시 할 미디어 파일을 선택하기 전에 모든 미디어 파일을 폴링해야합니다.
 
 ## Using Static Image Media Files for Linear Creative
-For best results, static images used in Linear Ad spots should be transcoded as a video media file. However, when a static image is offered as the media file for Linear creative, video players should attempt to display the image for as long as the `<Duration>` element indicates. Video Player UI elements should indicate to viewers that the image is progressing in order to avoid appearing to the user that the video player has frozen during ad play. If the static image cannot be displayed, then the video player should use the error event URI to send an error that describes the event (error 405 may be the most appropriate). See section 2.4.2 for details on error messages.
+최상의 결과를 얻으려면 선형 광고 스폿에 사용되는 정지 이미지를 비디오 미디어 파일로 트랜스 코딩해야합니다. 그러나 정적 이미지가 선형 소재의 미디어 파일로 제공되면 동영상 플레이어는 '<Duration>'요소가 나타내는 한 이미지를 표시하려고 시도해야합니다. 동영상 플레이어 UI 요소는 광고 재생 중에 동영상 플레이어가 정지되었다고 사용자에게 표시되지 않도록 이미지가 진행 중임을 시청자에게 나타내야합니다. 정적 이미지를 표시 할 수없는 경우 동영상 플레이어는 오류 이벤트 URI를 사용하여 이벤트를 설명하는 오류를 보내야합니다 (오류 405가 가장 적절할 수 있음). 오류 메시지에 대한 자세한 내용은 2.4.2 절을 참조하십시오.
