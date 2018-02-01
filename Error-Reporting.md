@@ -47,15 +47,15 @@ The following table lists VAST 3.0 error codes and their descriptions.
 | 203 | Video player expecting different size. |
 | 300 | General Wrapper error. |
 | 301 | Wrapper 요소에 제공된 VAST URI의 시간 초과 또는 후속 Wrapper 요소에 제공된 VAST URI의 시간 초과입니다. (URI를 사용할 수 없거나 동영상 플레이어가 정의한대로 시간 제한에 도달했습니다.) |
-| 302 | Wrapper limit reached, as defined by the video player. Too many Wrapper responses have been received with no InLine response. |
-| 303 | No Ads VAST response after one or more Wrappers. |
-| 400 | General Linear error. Video player is unable to display the Linear Ad. |
+| 302 | 동영상 플레이어에서 정의한 래퍼 한도에 도달했습니다. InLine 응답이없는 래퍼 응답이 너무 많습니다. |
+| 303 | 하나 이상의 래퍼 후에 VAST 응답이 없습니다. |
+| 400 | General Linear error. 동영상 플레이어가 선형 광고를 표시 할 수 없습니다. |
 | 401 | File not found. Unable to find Linear/MediaFile from URI. |
 | 402 | Timeout of MediaFile URI. |
-| 403 | Couldn’t find MediaFile that is supported by this video player, based on the attributes of the MediaFile element. |
-| 405 | Problem displaying MediaFile. Video player found a MediaFile with supported type but couldn’t display it. MediaFile may include: unsupported codecs, different MIME type than MediaFile@type, unsupported delivery method, etc. |
+| 403 | MediaFile 요소의 속성을 기반으로이 비디오 플레이어에서 지원하는 MediaFile을 찾을 수 없습니다. |
+| 405 | Problem displaying MediaFile. 비디오 플레이어가 지원되는 유형의 MediaFile을 발견했지만 표시 할 수 없습니다. MediaFile에는 지원되지 않는 코덱, MediaFile@type과 다른 MIME 유형, 지원되지 않는 전달 방법 등이 포함될 수 있습니다. |
 | 500 | General NonLinearAds error. |
-| 501 | Unable to display NonLinear Ad because creative dimensions do not align with creative display area (i.e. creative dimension too large). |
+| 501 | 광고 소재 크기가 광고 소재 표시 영역과 맞지 않으므로 NonLinear 광고를 표시 할 수 없습니다. (i.e. creative dimension too large). |
 | 502 | Unable to fetch NonLinearAds/NonLinear resource. |
 | 503 | Couldn’t find NonLinear resource with supported type. |
 | 600 | General CompanionAds error. |
