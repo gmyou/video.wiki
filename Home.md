@@ -75,4 +75,6 @@
 
 2.4.1.* [Wrapper Chain and Multiple Ad Management Using Attributes](https://github.com/gmyou/video/wiki/Wrapper-Chain-and-Multiple-Ad-Management-Using-Attributes#wrapper-chain-and-multiple-ad-management-using-attributes)
 
-2.4.2 Error Reporting
+2.4.2 [Error Reporting](https://github.com/gmyou/video/wiki/Error-Reporting#error-reporting)
+
+2.4.3 Industry Icon Support
