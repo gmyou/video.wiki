@@ -89,4 +89,4 @@
 
 ### 4. [Testing Protocols](https://github.com/gmyou/video/wiki/Testing-Protocols#testing-protocols)
 
-### 5. Migration from VAST 2.0 to 3.0
+### 5. [Migration from VAST 2.0 to 3.0](https://github.com/gmyou/video/wiki/Migration-from-VAST-2.0-to-3.0#migration-from-vast-20-to-30)
