@@ -59,7 +59,7 @@ The following table lists VAST 3.0 error codes and their descriptions.
 | 502 | Unable to fetch NonLinearAds/NonLinear resource. |
 | 503 | Couldn’t find NonLinear resource with supported type. |
 | 600 | General CompanionAds error. |
-| 601 | Unable to display Companion because creative dimensions do not fit within Companion display area (i.e., no available space). |
+| 601 | 광고 소재 크기가 컴패니언 표시 영역에 맞지 않아 컴패니언을 표시 할 수 없습니다. (i.e., no available space). |
 | 602 | Unable to display Required Companion. |
 | 603 | Unable to fetch CompanionAds/Companion resource. |
 | 604 | Couldn’t find Companion resource with supported type. |
@@ -67,12 +67,12 @@ The following table lists VAST 3.0 error codes and their descriptions.
 | 901 | General VPAID error. |
 
 ### No Ad Response
-When the ad server does not or cannot return an Ad, the VAST response should contain only the root <VAST> element with optional `<Error>` element, as shown below:
+광고 서버가 광고를 반환하지 않거나 반환 할 수없는 경우 VAST 응답에는 아래에 표시된 것처럼 선택적 `<error>` 요소가 있는 루트 `<VAST>` 요소 만 포함되어야합니다.:
 ```xml
 <VAST version=”3.0”> <Error>
 <![CDATA[http://adserver.com/noad.gif]> </Error>
 </VAST>
 ```
-The VAST `<Error>` element is optional but if included, the video player must send a request to the URI provided when the VAST response returns an empty InLine response after a chain of one or more wrapper ads. If an [ERRORCODE] macro is included, the video player should substitute with error code 303.
+VAST `<Error>`요소는 선택 사항이지만 포함되는 경우 동영상 플레이어는 VAST 응답이 하나 이상의 래퍼 광고 체인 뒤에 빈 InLine 응답을 반환하면 URI에 요청을 보내야합니다. [ERRORCODE] 매크로가 포함 된 경우 동영상 플레이어는 오류 코드 303으로 대체해야합니다.
 
-Besides the VAST level `<Error>` resource file, no other tracking resource requests are required of the video player in a no-ad response in either the Inline Ad or any Wrapper ads.
+VAST 수준의 `<Error>` 리소스 파일 외에도 인라인 광고 또는 래퍼 광고에서 비 광고 응답의 동영상 플레이어에 다른 추적 리소스 요청이 필요하지 않습니다.
