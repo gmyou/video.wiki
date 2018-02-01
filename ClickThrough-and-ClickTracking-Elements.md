@@ -20,4 +20,4 @@
 | Any static response <br>where the video palyer handles the click <br>(i.e. playerHandlersClick=false in VPAID) | `<CompanionClickThrough>` | `N/A` |
 | Any static response <br>where the ad unit handles the click <br>(i.e. playerHandlersClick=false in VPAID) | `<CompanionClickThrough>` | `<CompanionClickThrough>` |
 
-> When tracking clicks for Companion creative in a Wrapper that also include the creative resource files, then Companion creative should be treated as InLine creative and the <CompanionClickThrough> element should be used.
+> 래퍼에서 소재 리소스 파일을 포함하는 컴패니언 광고 소재에 대한 클릭을 추적 할 때 컴패니언 광고 소재는 InLine 소재로 처리되어야하며 요소를 사용해야합니다.
