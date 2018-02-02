@@ -44,7 +44,7 @@ VAST 형식으로 게재 된 광고를 추적하는 작업은 VAST 응답의 여
 * `< NonLinear>` Tracking Elements (See Section 2.2.5.2 for more information)
     * `<NonLinearClickThrough>` contains a URI for a Webpage that the video player should open in
 a Web browser window when the user clicks on the Nonlinear creative
-    * `<NonLinearClickTracking>`은 비디오 플레이어가 취해야 할 위치 나 파일의 URI를 포함합니다
+    * `<NonLinearClickTracking>`에는 동영상 플레이어가 있어야하는 위치 또는 파일에 대한 URI가 포함됩니다.
 사용자가 비선형 광고 소재를 클릭하면 요청; 광고 소재가 클릭을 처리 할 때 인라인 클릭을 추적하는 데 사용됩니다. 래퍼 광고에서 URI는 래퍼 이후에 발생하는 인라인 응답에 대한 클릭 연결을 추적하는 데 사용됩니다
 
 모든 추적 요소는 InLine 응답이 반환되지 않을 때만 사용되기 때문에`<Error>`요소를 제외하고 InLine 및 Wrapper 형식에서 사용할 수 있습니다.
