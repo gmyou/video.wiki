@@ -11,3 +11,6 @@
 2.5 [Using VPAID in Conjunction with VAST](https://github.com/gmyou/video/wiki/Using-VPAID-in-Conjunction-with-VAST#25-using-vpaid-in-conjunction-with-vast)
 
 3. [VPAID Protocol Details](https://github.com/gmyou/video/wiki/VPAID-Protocol-Details#3-vpaid-protocol-details)
+
+3.1 [Methods](https://github.com/gmyou/video/wiki/VPAID-Methods#31-methods)
+
