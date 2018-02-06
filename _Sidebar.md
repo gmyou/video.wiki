@@ -15,3 +15,5 @@
 3.1 [Methods](https://github.com/gmyou/video/wiki/VPAID-Methods#31-methods)
 
 3.2 [Properties](https://github.com/gmyou/video/wiki/VPAID-Properties#32-properties)
+
+3.3 [Dispatched Events](https://github.com/gmyou/video/wiki/Dispatched-Events#33-dispatched-events)
