@@ -21,3 +21,5 @@
 3.4 [Error Handling and Timeouts](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#34-error-handling-and-timeouts)
 
 4 [Security](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#4-security)
+
+5 [Example Ads and the VPAID Process](https://github.com/gmyou/video/wiki/Example-Ads-and-the-VPAID-Process#5-example-ads-and-the-vpaid-process)
