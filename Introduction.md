@@ -1,38 +1,34 @@
 # 1. Introduction
 
-Ads served into a publisher’s video content stream render within the video player environment inline with the video content, while traditional banners render on the webpage itself. The video player makes the ad call (instead of the browser) and interprets the ad response from the ad server. The video player is also the run-time environment for the in-stream video ad unit and controls its lifecycle.
+게시자의 동영상 콘텐츠 스트림에 게재되는 광고는 동영상 플레이어 환경에서 동영상 콘텐츠와 함께 렌더링되지만, 전통적인 배너는 웹 페이지 자체에서 렌더링됩니다. 동영상 플레이어가 브라우저 대신 광고 호출을하고 광고 서버의 광고 응답을 해석합니다. 동영상 플레이어는 인스 트림 동영상 광고 단위의 런타임 환경이기도하며 수명주기를 제어합니다.
 
-This relationship between the video player and the in-stream video ad unit becomes more complex as technology advances. Many ads displayed in-stream with video content are executable: they contain logic which must be executed by the video player in order to provide an interactive user experience and/or to support the collection of a rich set of interaction metrics. If video players are to support these executable ad units, they require an API to support ongoing communication between the players and the ad units.
+동영상 플레이어와 인스 트림 동영상 광고 단위 간의 이러한 관계는 기술 발전에 따라 더욱 복잡해집니다. 동영상 콘텐츠가있는 인스 트림 광고는 실행 가능합니다. 대화 형 사용자 경험을 제공하거나 풍부한 상호 작용 측정 항목 집합을 지원하기 위해 동영상 플레이어에서 실행해야하는 논리가 포함되어 있습니다. 동영상 플레이어가 이러한 실행 가능한 광고 단위를 지원하려면 플레이어와 광고 단위 간의 지속적인 커뮤니케이션을 지원하는 API가 필요합니다.
 
-VPAID offers an API to facilitate increasing complexity in video advertising, enabling video players to accept more ads, and a platform that offers more value to advertisers and publishers alike.
+VPAID는 동영상 광고의 복잡성을 증가시키고 동영상 플레이어가 더 많은 광고를 허용 할 수있게 해주는 API와 광고주와 게시자에게 더 많은 가치를 제공하는 플랫폼을 제공합니다.
 
 ## 1.1 VPAID Enables Ad Interactivity
 
-Relative to standard linear video ads, executable ads provide a far more dynamic advertising experience for consumers, because they enable rich user interaction. For example, an executable in-stream video ad unit may include additional clickable links and buttons that allow the user to view a longer form of the ad, share the ad using social media, or request more information, such as store locations or show times. These rich interactions can be captured in real-time metrics, offering advertisers interaction reports that are just as rich as the advertising experience. The VPAID API allows advertisers to distribute these executable ads across a broad set of compliant video players and publishers, to many compliant publishers.
+표준 선형 비디오 광고와 비교할 때 실행 가능 광고는 풍부한 사용자 상호 작용을 가능하게하므로 소비자에게 훨씬 더 역동적 인 광고 환경을 제공합니다. 예를 들어 실행 가능한 인스 트림 동영상 광고 단위에는 사용자가 더 긴 형식의 광고를 보거나 소셜 미디어를 사용하여 광고를 공유하거나 매장 위치 또는 쇼 시간과 같은 추가 정보를 요청할 수있는 추가 클릭 가능한 링크 및 버튼이 포함될 수 있습니다 . 이러한 풍부한 상호 작용을 실시간 통계로 캡처하여 광고 경험만큼이나 풍부한 상호 작용 보고서를 광고주에게 제공 할 수 있습니다. 광고주는 VPAID API를 사용하여 광범위한 호환 동영상 플레이어 및 게시자, 여러 호환 게시자에게 이러한 실행 광고를 배포 할 수 있습니다.
 
 In the diagram below, both a VPAID ad unit and a VAST ad unit have been served to a video player:
 
 ![](https://github.com/gmyou/video/blob/master/asset/vpaid/1.1.png?raw=true)
 
-The VAST ad unit is served as a package: everything needed to serve the ad is included in the VAST XML document for the ad unit. The video player can only report on certain essential events like start, click, pause, play, etc. User interactions can’t change the ad playback in any way. The ad plays for a set duration with only basic interactions.
+VAST 광고 단위는 패키지로 제공됩니다. 광고를 게재하는 데 필요한 모든 것이 광고 단위 용 VAST XML 문서에 포함됩니다. 동영상 플레이어는 시작, 클릭, 일시 중지, 재생 등과 같은 필수 일정에 대해서만보고 할 수 있습니다. 사용자 상호 작용은 어떤 방식 으로든 광고 재생을 변경할 수 없습니다. 기본 상호 작용만으로 설정된 기간 동안 광고가 재생됩니다.
 
-With a VPAID-compliant executable ad unit, the interactive experience engages users and offers a dynamic brand opportunity for the advertiser. Such interactions happen in real time and can be reported to the advertiser.
+VPAID 준수 실행 광고 단위를 사용하면 사용자에게 적극적으로 참여하고 광고주에게 역동적 인 브랜드 기회를 제공 할 수 있습니다. 이러한 상호 작용은 실시간으로 이루어지며 광고주에게보고 될 수 있습니다.
 
-Because VPAID offers such a dynamic advertising experience and a growing acceptance in the industry, advertisers are increasing their use of VPAID-enabled ad units. Publishers offering video players that are VPAID-enabled can accept more of these ads—often for premium compensation.
+VPAID는 이와 같은 역동적 인 광고 환경을 제공하고 업계에서 널리 받아 들여지고 있으므로 광고주는 VPAID를 사용하는 광고 단위 사용을 늘리고 있습니다. VPAID를 지원하는 동영상 플레이어를 제공하는 게시자는 프리미엄 보상을 위해 이러한 광고를 더 많이 허용 할 수 있습니다.
 
 ## 1.2 Video Ad Flow with VPAID
 
-
-VPAID opens a line of communication between an executable ad unit and a video player. This open line of communication makes it possible for the two to interact. For example, if an ad is designed to play at a particular moment during a video, the video player can notify the ad unit when the moment is reached so the ad can display as designed. Likewise, if the state of an ad changes because of user interaction, notice of the change from the video player can trigger the ad unit to react.
-
+VPAID는 실행 가능한 광고 단위와 동영상 플레이어 간의 통신 라인을 엽니 다. 이 열린 커뮤니케이션 라인은 두 사람이 상호 작용할 수있게합니다. 예를 들어 동영상 중 특정 순간에 광고가 재생되도록 디자인 된 경우 순간에 도달하면 동영상 플레이어가 광고 단위에 광고를 표시하여 광고가 의도 한대로 표시되도록 할 수 있습니다. 마찬가지로 사용자 상호 작용으로 인해 광고 상태가 변경되면 동영상 플레이어에서 변경된 알림을 통해 광고 단위가 반응 할 수 있습니다.
 The diagram below displays a simplified example of how a video ad unit and video player interact using VPAID:
 
 ![](https://github.com/gmyou/video/blob/master/asset/vpaid/1.2.png?raw=true)
 
 
-1. **Call**: The player makes an ad call to the ad server. The format for this ad call is not specified in these guidelines in order to maintain flexibility for the many variations of ad server formats.
-2. **Response**: The ad server responds with a VAST XML containing a VPAID-compliant executable ad unit.
-3. **Ongoing Communication**: The video player and the ad unit remain in communication as the ad executes and displays to the user. Using VPAID, the video player can get and set properties for the ad unit, and the ad unit can dispatch events
-to the video player.
-4. **Tracking Impressions & Activities**: The video player and the ad unit can each
-send impression and activity tracking requests to their respective ad servers (ad server tracking is not specified by VPAID).
+1. **Call**: 플레이어가 광고 서버에 광고 호출을합니다. 이 광고 호출의 형식은 다양한 광고 서버 형식의 유연성을 유지하기 위해이 가이드 라인에 지정되어 있지 않습니다.
+2. **Response**: 광고 서버는 VPAID 준수 실행 광고 단위가 포함 된 VAST XML로 응답합니다.
+3. **Ongoing Communication**: 동영상 플레이어와 광고 단위는 광고가 실행되고 사용자에게 표시 될 때 통신 상태를 유지합니다. 동영상 플레이어는 VPAID를 사용하여 광고 단위에 대한 속성을 가져오고 설정할 수 있으며 광고 단위는 이벤트를 동영상 플레이어에 전달할 수 있습니다.
+4. **Tracking Impressions & Activities**: 동영상 플레이어와 광고 단위는 각각 노출 수 및 활동 추적 요청을 각 광고 서버에 전송할 수 있습니다 (광고 서버 추적은 VPAID에 의해 지정되지 않음).
