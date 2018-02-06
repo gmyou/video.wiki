@@ -29,4 +29,5 @@
 Example
 * [AdLoading](https://github.com/gmyou/video/wiki/Examples#example-of-adloading)
 * [checkVPAID](https://github.com/gmyou/video/wiki/Examples#example-code-to-check-if-the-vpaidcreative-implements-all-of-the-functions-required-by-the-vpaid-spec)
-* [Example Ad Implementation](https://github.com/gmyou/video/wiki/Examples#example-ad-implementation)
+* [Implementation](https://github.com/gmyou/video/wiki/Examples#example-ad-implementation)
+* [Interface](https://github.com/gmyou/video/wiki/Examples)
