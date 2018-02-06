@@ -32,4 +32,7 @@ The diagram below displays a simplified example of how a video ad unit and video
 
 1. **Call**: The player makes an ad call to the ad server. The format for this ad call is not specified in these guidelines in order to maintain flexibility for the many variations of ad server formats.
 2. **Response**: The ad server responds with a VAST XML containing a VPAID-compliant executable ad unit.
-3. **Ongoing Communication**: The video player and the ad unit remain in communication as the ad executes and displays to the user. Using VPAID, the video
+3. **Ongoing Communication**: The video player and the ad unit remain in communication as the ad executes and displays to the user. Using VPAID, the video player can get and set properties for the ad unit, and the ad unit can dispatch events
+to the video player.
+4. **Tracking Impressions & Activities**: The video player and the ad unit can each
+send impression and activity tracking requests to their respective ad servers (ad server tracking is not specified by VPAID).
