@@ -77,16 +77,16 @@ VPAID Process for a Click-to-Linear Video Ad:
   * Video player sees that the value is false. 
   *Video player delays loading content video.
 5. If viewer clicks to expand the ad:
-  * Ad unit sets adLinear = true and sends AdLinearChange.
-  * Ad may set adExpanded = true and send AdExpandedChange
-  * Ad sends AdInteraction.
+  * Ad unit sets `adLinear` = true and sends `AdLinearChange`.
+  * Ad may set `adExpanded` = true and send `AdExpandedChange`
+  * Ad sends `AdInteraction`.
   * Video player pauses content video.
   * The video ad plays and completes.
-  * Ad unit sets adExpanded = false and sends AdExpandedChange.
-  * Ad unit sets adLinear = false and sends AdLinearChange.
+  * Ad unit sets `adExpanded` = false and sends `AdExpandedChange`.
+  * Ad unit sets `adLinear` = false and sends `AdLinearChange`.
   * Video player continues content video playback
-6. Video player calls stopAd() when ad display time has elapsed
-  * Ad unit sends AdStopped.
+6. Video player calls `stopAd()` when ad display time has elapsed
+  * Ad unit sends `AdStopped`.
   * Video player continues content video playback.
 
 Without VPAID (or a custom solution), this interaction is not possible. Other interactions, such expanding the ad upon click and variable duration dependent on interaction, are also
