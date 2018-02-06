@@ -60,3 +60,33 @@ An overlay banner is an ad that displays over content video during video playbac
 6. Content video continues to play.
 
 Without VPAID, the overlay banner can be executed using a non-linear ad with defined duration in which the video player defines ad position. However, interaction is limited unless VPAID or some custom solution for the ad unit and video player is implemented. The example below shows how VPAID enables interactivity for the overlay banner.
+
+## 5.4 Overlay Banner with Click-to-Linear Video Ad
+VPAID enables a rich, interactive experience in video overlay banners. As in the standard overlay example on the previous page, the ad displays over the content video while the content video is playing. However, VPAID enables the video player to stop its video content playback when a viewer clicks the ad so that the ad unit can initiate a linear video ad or expand for a broader engagement opportunity. When the linear ad or expanded portion has completed, the content video resumes playback.
+
+![](https://github.com/gmyou/video/blob/master/asset/vpaid/5.4.png?raw=true)
+
+VPAID Process for a Click-to-Linear Video Ad:
+1. Video player calls handshakeVersion(“2.0”). 
+  * Ad unit returns ”2.0.”
+2. Video player calls initAd(500, 400, “normal”, 500). 
+  * Ad unit loads and returns AdLoaded.
+3. Video player calls startAd().
+  * Ad unit starts ad display and returns AdStarted.
+4. Video player gets adLinear.
+  * Video player sees that the value is false. 
+  *Video player delays loading content video.
+5. If viewer clicks to expand the ad:
+  * Ad unit sets adLinear = true and sends AdLinearChange.
+  * Ad may set adExpanded = true and send AdExpandedChange
+  * Ad sends AdInteraction.
+  * Video player pauses content video.
+  * The video ad plays and completes.
+  * Ad unit sets adExpanded = false and sends AdExpandedChange.
+  * Ad unit sets adLinear = false and sends AdLinearChange.
+  * Video player continues content video playback
+6. Video player calls stopAd() when ad display time has elapsed
+  * Ad unit sends AdStopped.
+  * Video player continues content video playback.
+
+Without VPAID (or a custom solution), this interaction is not possible. Other interactions, such expanding the ad upon click and variable duration dependent on interaction, are also
