@@ -80,3 +80,28 @@ Three parameters are available for the event:
 the event. Set to true, the video player opens the new browser window to the URL provided. Set to false, the ad unit handles the event.
 
 The AdClickThru event is included under the same name in Digital Video In-Stream Ad Metrics Definitions and must be implemented to be IAB compliant.
+
+### 3.3.15 AdInteraction
+AdInteraction is new in VPAID 2.0.
+
+This event was introduced to capture all user interactions under one metric aside from any clicks that result in redirecting the user to specified site. AdInteraction events might include hover-overs, clicks that don’t result in a ClickThru, click-and-drag interactions, and the events described in section 3.3.16. While AdInteraction does not replace any other metrics, it can be used in addition to other metrics. Keep in mind that recording both an AdUserMinimize and an AdInteraction for the same event is just one event with two names. Other custom interactions, such as “Dealer Locator” for example don’t exist in any VPAID events, so it could be recorded under the AdInteraction event.
+
+The AdInteraction event is sent by the ad unit to indicate any interaction with the ad EXCEPT for ad clickthroughs. An ad clickthrough is indicated using the AdClickThru event described in section 3.3.14.
+
+One parameter is available for the event:
+
+* **String Id**: used for tracking purposes
+
+### 3.3.16 AdUserAcceptInvitation, AdUserMinimize, AdUserClose
+The AdUserAcceptInvitation, AdUserMinimize and AdUserClose events are sent by the ad unit when they meet requirements of the same names as set in Digital Video In-Stream Ad Metrics Definitions. Each of these events indicates user-initiated action that the ad unit dispatches to the video player. The video player may choose to report these events externally, but takes no other action.
+
+### 3.3.17 AdPaused, AdPlaying
+The AdPaused and AdPlaying events are sent in response to the pauseAd() and resumeAd() method calls, respectively, to confirm that the ad has either paused or is playing. Sending AdPaused indicates that the ad has stopped all audio and any animation in progress. Other settings, such as adjusting the ad’s visibility or removing ad elements from the UI, may be implemented until resumeAd() is called. Sending AdPlaying indicates that the ad unit has resumed playback from the point at which it was paused. See pauseAd() and resumeAd() method descriptions for more detail.
+
+### 3.3.18 AdLog
+The AdLog event is optional and can be used to relay debugging information. One parameter is available for this event:
+
+* **String Id**: used for tracking purposes
+
+### 3.3.19 AdError
+The AdError event is sent when the ad unit has experienced a fatal error. Before the ad unit sends AdError it must clean up all resources and cancel any pending ad playback. The video player must remove any ad UI, and recover to its regular content playback state. The **String message** parameter can be used to provide more specific information to the video player.
