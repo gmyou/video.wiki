@@ -1,3 +1,3 @@
-# [VPAID v2.0]()https://github.com/gmyou/video/wiki/Introduction
+# [VPAID v2.0](https://github.com/gmyou/video/wiki/Introduction)
 
 1.1 [VPAID Enables Ad Interactivity](https://github.com/gmyou/video/wiki/Introduction#11-vpaid-enables-ad-interactivity)
