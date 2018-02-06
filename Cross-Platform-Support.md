@@ -17,3 +17,9 @@ The following technical scenarios are out of scope:
 **Impression and Display Tracking Guidelines**: VPAID enables rich display and interaction tracking and provides details about how this works. However, the timing and method for what and when to count is out of scope for this document. Please refer to the IAB Digital Video Ad Measurement Guidelines for impression and display tracking guidelines.
 
 **Ad Rule Management**: The logic for managing ad rules and any included business rules for deciding when to make an ad call and which type of ad to call are out of scope for this document.
+
+## 1.5 VPAID, MRAID and Mobile Technology
+
+VPAID was designed to work across multiple platforms, many of which include various mobile devices. However, VPAID interactions are limited where specific mobile interactions apply. For example, VPAID isn’t designed to track use of the accelerometer in mobile devices such as when the user “shakes” the mobile device to play a song or initiate some other action.
+
+IAB offers a specification for managing interactions between mobile apps and rich media ad units. The Mobile Rich Media Ad Interface Definition (MRAID) can be used for ads targeted specifically to mobile devices where ads are played in mobile applications, but VPAID is for use in campaigns targeted to digital video across any technical video player platform, including mobile.
