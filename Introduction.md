@@ -23,6 +23,7 @@ VPAID는 이와 같은 역동적 인 광고 환경을 제공하고 업계에서 
 ## 1.2 Video Ad Flow with VPAID
 
 VPAID는 실행 가능한 광고 단위와 동영상 플레이어 간의 통신 라인을 엽니 다. 이 열린 커뮤니케이션 라인은 두 사람이 상호 작용할 수있게합니다. 예를 들어 동영상 중 특정 순간에 광고가 재생되도록 디자인 된 경우 순간에 도달하면 동영상 플레이어가 광고 단위에 광고를 표시하여 광고가 의도 한대로 표시되도록 할 수 있습니다. 마찬가지로 사용자 상호 작용으로 인해 광고 상태가 변경되면 동영상 플레이어에서 변경된 알림을 통해 광고 단위가 반응 할 수 있습니다.
+
 The diagram below displays a simplified example of how a video ad unit and video player interact using VPAID:
 
 ![](https://github.com/gmyou/video/blob/master/asset/vpaid/1.2.png?raw=true)
