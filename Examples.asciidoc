@@ -1,5 +1,4 @@
-
-**Example of AdLoading**
+## Example of AdLoading
 
 ```javascript
 iframe = document.createElement('iframe');
@@ -15,7 +14,7 @@ if (fn && typeof fn == 'function') {
 ```
 In the example the return value of the function is an instance of the ad class
 
-**Example code to check if the VPAIDCreative implements all of the functions required by the VPAID spec**
+## Example code to check if the VPAIDCreative implements all of the functions required by the VPAID spec
 
 ```javascript
 this.checkVPAIDInterface = function(VPAIDCreative) {
@@ -38,7 +37,7 @@ this.checkVPAIDInterface = function(VPAIDCreative) {
 };
 ```
 
-**Example Ad Implementation**
+## Example Ad Implementation
 
 This is an example of basic implementation of a Linear VPAID ad.
 ```javascript
