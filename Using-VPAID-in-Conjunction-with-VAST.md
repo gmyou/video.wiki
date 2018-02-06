@@ -26,24 +26,24 @@ Duplicate events may be recorded if the VPAID ad unit sends tracking requests to
 
 Table 2.5.3 below shows the correspondence between VPAID events and VAST events. When served in a VAST response, VPAID events in the left column of the table should trigger the corresponding VAST event (if any) in the column on the right.
 
-| Receive VPAID event... | ...triggers VAST TrackingEvent |
-| -- | -- |
-| AdLoaded | - |
-| AdSkipped | skip |
-| AdStarted | creativeView |
-| AdStopped | - |
-| AdLinearChange | - |
-| AdExpandedChange | - |
-| AdRemainingTimeChange | - |
-| AdVolumeChange | if (currentVolume==0 and lastVolume>0) then mute<br>if (currentVolume>0 and lastVolume==0) then unmute |
-| AdImpression | `<Impression>` (the VAST element; not an event type) |
-| AdVideoStart,<br>AdVideoFirstQuertile,<br>AdVideoMidpoint,<br>AdVideoThirdQuartile,<br>AdVideoComplete | start,<br>firstQuertile,<br>midpoint,<br>thirdQuartile,<br>complete |
-| AdClickThru | `<ClickTracking>` (ClickTracking is a VAST element under <VideoClicks>, not an event type) |
-| AdInteraction | - |
-| AdUserAcceptInvitation,<br>AdUserMinimize,<br>AdUserClose | acceptInvitation,<br>collapse,<br>close |
-| AdPaused,<br>AdPlaying | pause,<br>resume |
-| AdLog | - |
-| AdError | error (with error code 901, as noted in VAST 3.0) |
+| Call from Video Player | Receive VPAID event... | ...triggers VAST TrackingEvent |
+| -- | -- | -- |
+| initAd() | AdLoaded | - |
+| skipAd() | AdSkipped | skip |
+| startAd() | AdStarted | creativeView |
+| stopAd() | AdStopped | - |
+| . | AdLinearChange | - |
+| expandAd() | AdExpandedChange | - |
+| . | AdRemainingTimeChange | - |
+| . | AdVolumeChange | if (currentVolume==0 and lastVolume>0) then mute<br>if (currentVolume>0 and lastVolume==0) then unmute |
+| . | AdImpression | `<Impression>` (the VAST element; not an event type) |
+| . | AdVideoStart,<br>AdVideoFirstQuertile,<br>AdVideoMidpoint,<br>AdVideoThirdQuartile,<br>AdVideoComplete | start,<br>firstQuertile,<br>midpoint,<br>thirdQuartile,<br>complete |
+| . | AdClickThru | `<ClickTracking>` (ClickTracking is a VAST element under <VideoClicks>, not an event type) |
+| . | AdInteraction | - |
+| . | AdUserAcceptInvitation,<br>AdUserMinimize,<br>AdUserClose | acceptInvitation,<br>collapse,<br>close |
+| pauseAd(),<br>resumeAd() | AdPaused,<br>AdPlaying | pause,<br>resume |
+| . | AdLog | - |
+| . | AdError | error (with error code 901, as noted in VAST 3.0) |
 
 **Table 2.6.3: VPAID/VAST Tracking Event Map**
 
