@@ -19,3 +19,5 @@
 3.3 [Dispatched Events](https://github.com/gmyou/video/wiki/Dispatched-Events#33-dispatched-events)
 
 3.4 [Error Handling and Timeouts](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#34-error-handling-and-timeouts)
+
+4 [Security](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#4-security)
