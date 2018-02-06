@@ -66,3 +66,30 @@ unsubscribe (fn: Reference, event : String) :void
 * The video player calls this method to remove a listener for a particular event
   * event is the name of the event that the video player is unsubscribing from
   * fn is the event listener that is being removed
+
+### 8.1.2 Properties
+The ad maintains properties described as part of the section 3.2. For the JavaScript implementation, the ad provides a getter, and if the property is settable, a setter function for each of the proprties. Player uses property specific getter and setter functions to access the ad properties. For example, player gets/sets adVolume using the following functions implemented by the ad:
+
+* getAdVolume() : Number
+* setAdVolume( val : Number ) : void
+
+If the property can only be read by the player but cannot be set by it, ad only provides a getter function. For example for adExpanded property, ad only provides following getter function:
+
+* getAdExpanded() : Number
+Same scheme is used for all of the other properties described in section 3.2.
+
+### 8.1.3 Security
+VPAID uses the ad rendering approach as described in the “IAB Best Practice for Rich Media Ads in Asynchronous Ad Documents” found at the following link for further review:
+
+http://www.iab.net/media/file/rich_media_ajax_best_practices.pdf
+
+The VPAID ad unit is rendered within a friendly IFRAME (FIF) and can access the DOM of the page in which the player is rendered.
+
+As modern technology further enables isolation between the display ad and the publisher page content, IAB will embark on developing specifications for enhanced security and VPAID will be updated to incorporate applicable security recommendations.
+
+### 8.1.4 Ad Rendering and Namespace Management
+
+To provide interoperability between the video player and ad unit implementations, the video player and the ad unit must follow, beyond the API specification, guidelines related to ad loading and rendering. The ad loading and rendering guidelines are described below and include example code.
+
+* In order to avoid namespace collisions across multiple ads on the same page, all ad javascript should be loaded in a friendly iframe, effectively making the ad javascript the only element in the new DOM
+  * A standardized global factory function named 'getVPAIDAd()' will be called in the iframe to get an object of the ad and returned to the video player on the content page.
