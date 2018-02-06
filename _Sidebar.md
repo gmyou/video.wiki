@@ -3,3 +3,5 @@
 1. [Introduction](https://github.com/gmyou/video/wiki/Introduction#1-introduction)
 
 1.1 [VPAID Enables Ad Interactivity](https://github.com/gmyou/video/wiki/Introduction#11-vpaid-enables-ad-interactivity)
+
+1.3 [Cross-Platform Support](https://github.com/gmyou/video/wiki/Cross-Platform-Support#13-cross-platform-support)
