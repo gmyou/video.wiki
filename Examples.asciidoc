@@ -118,7 +118,7 @@ getVPAIDAd = function() {
 };
 ```
 
-**Sample Video player Interface Code**
+## Sample Video player Interface Code
 
 * This code is meant to be part of the video player that interacts with the ad.
 * It effectively wraps the VPAID creative into an enveloping object that the video player
