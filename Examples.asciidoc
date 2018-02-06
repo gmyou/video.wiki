@@ -14,7 +14,7 @@ if (fn && typeof fn == 'function') {
 ```
 In the example the return value of the function is an instance of the ad class
 
-## Example code to check if the VPAIDCreative implements all of the functions required by the VPAID spec
+## Example code to check if the VPAID Creative implements all of the functions required by the VPAID spec
 
 ```javascript
 this.checkVPAIDInterface = function(VPAIDCreative) {
