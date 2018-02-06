@@ -17,3 +17,5 @@
 3.2 [Properties](https://github.com/gmyou/video/wiki/VPAID-Properties#32-properties)
 
 3.3 [Dispatched Events](https://github.com/gmyou/video/wiki/Dispatched-Events#33-dispatched-events)
+
+3.4 [Error Handling and Timeouts](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#34-error-handling-and-timeouts)
