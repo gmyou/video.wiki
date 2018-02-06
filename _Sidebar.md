@@ -23,3 +23,5 @@
 4 [Security](https://github.com/gmyou/video/wiki/Error-Handling-and-Timeouts#4-security)
 
 5 [Example Ads and the VPAID Process](https://github.com/gmyou/video/wiki/Example-Ads-and-the-VPAID-Process#5-example-ads-and-the-vpaid-process)
+
+8 [JavaScript Implementation](https://github.com/gmyou/video/wiki/JavaScript-Implementation#8-javascript-implementation)
