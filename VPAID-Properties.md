@@ -91,3 +91,35 @@ The value of this property is a String that provides ad companion details in VAS
 If the video player calls for adCompanions(), it must wait until after receiving the VPAID AdLoaded event, and any companions provided must not display until after the VPAID AdImpression event is received. Delaying companion display until after the AdImpression event prevents display of any companion banners in the case where the video ad fails to register an impression.
 
 If this property is used but no Companions are available the property should return an empty string “”.
+
+Example of a basic `<AdCompanions>` element from VAST as it may be passed in the
+VPAID adCompanions property:
+```xml
+<AdCompanions>
+     <Companion>
+          <StaticResource type=”image/jpg”>
+               <![CDATA[
+               http://AdServer.com/120x60companion.jpg
+               ]>
+          </StaticResource>
+          <TrackingEvents>
+               <Tracking event=creativeView>
+                    <![CDATA[
+                    http://AdServer.com/creativeview.jpg
+                    ]>
+               </Tracking>
+          </TrackingEvents>
+     </Companion>
+</AdCompanions>
+```
+
+### 3.2.10 adIcons
+get adIcons : Boolean
+
+The adIcon property is new to VPAID 2.0.
+
+Several initiatives in the advertising industry involve using an icon that overlays on top of an ad creative to provide some extended functionality such as to communicate with consumers or otherwise fulfill requirements of a specific initiative. Often this icon and its functionality may be provided by a vendor, and is not necessarily served by the ad server or included in the creative itself.
+
+One example of icon use is for compliance to certain Digital Advertising Alliance (DAA) self- regulatory principles for Online Behavioral Advertising (OBA). If you would like more information about the OBA Self Regulation program, please visit http://www.aboutads.info.
+
+The video player can use the adIcons property to avoid displaying duplicate icons over any icons that might be provided in the ad unit. Until the industry provides more guidance on how to pass metadata using common ad-serving protocols, this property is limited to a Boolean response. The default value is False. If one or more ad icons are present within the ad, the value returned is True. When set to True, the video player should not display any ad icons of its own.
