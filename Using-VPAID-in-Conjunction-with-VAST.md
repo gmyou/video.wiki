@@ -46,3 +46,22 @@ Table 2.5.3 below shows the correspondence between VPAID events and VAST events.
 | AdError | error (with error code 901, as noted in VAST 3.0) |
 
 **Table 2.6.3: VPAID/VAST Tracking Event Map**
+
+### 2.5.4 How to handle VPAID clicks in VAST context
+
+The following logic determines how the video player should respond to clicks:
+
+* The event.data.url is optional
+* If event.data.playerHandles is true and e.data.url is:
+  * **Not defined**: then the video player must use the VAST element, VideoClicks/ClickThrough.
+  * **Defined**: then the video player must use event.data.url.
+* If event.data.playerHandles is false, then the video player doesn’t open the landing page URL. The ad unit is responsible for opening the landing page URL in a new window in this case.
+
+**Note**: Regardless of the state of the event.data.handles, the video player must request the resource specified by the URIs in the `<VideoClicks>` and `<ClickTracking>` elements of VAST when it receives an AdClickThru VPAID event.
+
+### 2.5.5 How to Interpret the VAST Linear/Duration Element
+
+VAST doesn’t support interactive ad properties like the variable duration supported in VPAID ad units that can change in response to user interaction. When a VPAID ad unit has variable duration, the Linear/Duration element in VAST should be identified as the duration of the interactive ad unit before any user interaction.
+
+* In VPAID 1.0, the value of Linear/Duration element in VAST should use the value of the VPAID property, adRemainingTime, collected at the time of the AdStarted event (before user interaction).
+* In VPAID 2.0, use the VPAID property, adDuration, instead.
