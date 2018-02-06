@@ -19,3 +19,17 @@ The VAST ad unit is served as a package: everything needed to serve the ad is in
 With a VPAID-compliant executable ad unit, the interactive experience engages users and offers a dynamic brand opportunity for the advertiser. Such interactions happen in real time and can be reported to the advertiser.
 
 Because VPAID offers such a dynamic advertising experience and a growing acceptance in the industry, advertisers are increasing their use of VPAID-enabled ad units. Publishers offering video players that are VPAID-enabled can accept more of these ads—often for premium compensation.
+
+## 1.2 Video Ad Flow with VPAID
+
+
+VPAID opens a line of communication between an executable ad unit and a video player. This open line of communication makes it possible for the two to interact. For example, if an ad is designed to play at a particular moment during a video, the video player can notify the ad unit when the moment is reached so the ad can display as designed. Likewise, if the state of an ad changes because of user interaction, notice of the change from the video player can trigger the ad unit to react.
+
+The diagram below displays a simplified example of how a video ad unit and video player interact using VPAID:
+
+![](https://github.com/gmyou/video/blob/master/asset/vpaid/1.2.png?raw=true)
+
+
+1. **Call**: The player makes an ad call to the ad server. The format for this ad call is not specified in these guidelines in order to maintain flexibility for the many variations of ad server formats.
+2. **Response**: The ad server responds with a VAST XML containing a VPAID-compliant executable ad unit.
+3. **Ongoing Communication**: The video player and the ad unit remain in communication as the ad executes and displays to the user. Using VPAID, the video
