@@ -45,7 +45,7 @@ Table 2.5.3 below shows the correspondence between VPAID events and VAST events.
 | . | AdLog | - |
 | . | AdError | error (with error code 901, as noted in VAST 3.0) |
 
-**Table 2.6.3: VPAID/VAST Tracking Event Map**
+#### **Table 2.6.3: VPAID/VAST Tracking Event Map**
 
 ### 2.5.4 How to handle VPAID clicks in VAST context
 
