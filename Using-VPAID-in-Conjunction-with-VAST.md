@@ -26,6 +26,8 @@ Duplicate events may be recorded if the VPAID ad unit sends tracking requests to
 
 Table 2.5.3 below shows the correspondence between VPAID events and VAST events. When served in a VAST response, VPAID events in the left column of the table should trigger the corresponding VAST event (if any) in the column on the right.
 
+#### **Table 2.6.3: VPAID/VAST Tracking Event Map**
+
 | Call from Video Player | Receive VPAID event... | ...triggers VAST TrackingEvent |
 | -- | -- | -- |
 | initAd() | AdLoaded | - |
@@ -45,7 +47,6 @@ Table 2.5.3 below shows the correspondence between VPAID events and VAST events.
 | . | AdLog | - |
 | . | AdError | error (with error code 901, as noted in VAST 3.0) |
 
-#### **Table 2.6.3: VPAID/VAST Tracking Event Map**
 
 ### 2.5.4 How to handle VPAID clicks in VAST context
 
