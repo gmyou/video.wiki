@@ -10,6 +10,8 @@
 
 2.5 [Using VPAID in Conjunction with VAST](https://github.com/gmyou/video/wiki/Using-VPAID-in-Conjunction-with-VAST#25-using-vpaid-in-conjunction-with-vast)
 
+2.5.3 [Table 2.6.3: VPAID/VAST Tracking Event Map](https://github.com/gmyou/video/wiki/Using-VPAID-in-Conjunction-with-VAST#table-263-vpaidvast-tracking-event-map)
+
 3. [VPAID Protocol Details](https://github.com/gmyou/video/wiki/VPAID-Protocol-Details#3-vpaid-protocol-details)
 
 3.1 [Methods](https://github.com/gmyou/video/wiki/VPAID-Methods#31-methods)
