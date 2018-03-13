@@ -13,10 +13,10 @@ VAST 3.0에서 `<CompanionAds>`요소의 필수 속성은 여러 컴패니언이
 The expected behavior for displaying Companion ads depends on the following values:
 
 * **all**: 비디오 플레이어는 제공된 모든 `<Companion>` 요소에 대한 내용을 표시하려고 시도해야합니다. 모든 컴패니언 광고 소재를 표시 할 수없는 경우 광고를 무시하고 광고 서버에 `<Error>` 요소를 사용하여 알림을 보내야합니다
-* **any**: 동영상 플레이어는 제공된 <Companion> 요소 중 적어도 하나의 콘텐츠를 표시해야합니다 (즉, 페이지에 가장 적합한 크기로 표시). 컴패니언 광고 소재를 표시 할 수없는 경우 광고를 무시하고 광고 서버에 '<Error>'요소를 사용하여 알림을 보내야합니다
+* **any**: 동영상 플레이어는 제공된 `<Companion>` 요소 중 적어도 하나의 콘텐츠를 표시해야합니다 (즉, 페이지에 가장 적합한 크기로 표시). 컴패니언 광고 소재를 표시 할 수없는 경우 광고를 무시하고 광고 서버에 `<Error>` 요소를 사용하여 알림을 보내야합니다
 * **none**: 동영상 플레이어는 컴패니언 광고 소재를 표시하지 않도록 선택할 수 있지만 제한적이지는 않습니다. 광고 서버는 마스터 광고가 컴패니언 광고 소재와 함께 또는없이 표시되도록 광고주가 선호하는 경우이 옵션을 사용할 수 있습니다
 
-제공되지 않으면 비디오 플레이어는`<Companion> '요소 중 하나 또는 모두의 내용을 표시하도록 선택할 수 있습니다. 컴패니언이 표시되는 모든 경우에 동영상 플레이어는 선형 또는 비선형 마스터 소재와 동시에 컴패니언 광고 소재를 표시해야합니다.
+제공되지 않으면 비디오 플레이어는 `<Companion>` 요소 중 하나 또는 모두의 내용을 표시하도록 선택할 수 있습니다. 컴패니언이 표시되는 모든 경우에 동영상 플레이어는 선형 또는 비선형 마스터 소재와 동시에 컴패니언 광고 소재를 표시해야합니다.
 
 ## Companion Attributes
 The following attributes are available for the `<Companion>` element. Required attributes:
@@ -61,4 +61,4 @@ See section 2.2.5.2 for details about when to use the clickthrough and click-tra
 
 **Ad Server Implementation Note**
  
-> '<CompanionClickThrough>'요소는 'StaticResource> 인 컴패니언 광고 소재의 클릭 연결을 활성화하기 위해 제공됩니다. '<IFrameResource>'및 '<HTMLResource>'에 제공된 크리 에이 티브 리소스는 자체 클릭 연결을 제공 할 수 있습니다.
+> `<CompanionClickThrough>` 요소는 `<StaticResource>` 인 컴패니언 광고 소재의 클릭 연결을 활성화하기 위해 제공됩니다. `<IFrameResource>` 및 `<HTMLResource>` 에 제공된 크리 에이 티브 리소스는 자체 클릭 연결을 제공 할 수 있습니다.
