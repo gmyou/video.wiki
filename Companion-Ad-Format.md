@@ -49,8 +49,8 @@ VAST 3.0은 하나의`<Companion> '요소에 여러 리소스 파일을 허용�
 
 **Video Player Implementation Note**
  
-> 이제 VAST 3.0은 하나의`<Companion> '요소에 대해 여러 자원 요소를 허용합니다. 동영상 플레이어는`<Companion> '요소를 폴링하여 표시 할 가장 적합한 광고 소재를 찾습니다. 예를 들어 콘텐츠 게시자가 html 리소스 파일을 수락하면 동영상 플레이어는 사용 가능한 리소스 파일 중에서 <Companion>에있는 <HTMLResource> 요소를 찾아야합니다.
-VAST의 이전 버전에서는 각 '<Companion>'요소에 대해 하나의 리소스 파일 만 허용되었습니다. 이것은 중요한 변화이며 주목해야합니다.
+> 이제 VAST 3.0은 하나의 `<Companion>` 요소에 대해 여러 자원 요소를 허용합니다. 동영상 플레이어는 `<Companion>` 요소를 폴링하여 표시 할 가장 적합한 광고 소재를 찾습니다. 예를 들어 콘텐츠 게시자가 html 리소스 파일을 수락하면 동영상 플레이어는 사용 가능한 리소스 파일 중에서 `<Companion>`에 있는 `<HTMLResource>` 요소를 찾아야합니다.
+VAST의 이전 버전에서는 각 `<Companion>` 요소에 대해 하나의 리소스 파일 만 허용되었습니다. 이것은 중요한 변화이며 주목해야합니다.
 
 The following VAST example is a sample of a `<Companion>` element with multiple resource files:
 ```xml
