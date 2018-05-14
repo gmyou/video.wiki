@@ -41,5 +41,6 @@ Two attributes are available for the `<Ad>` elment:
 **Ad Structure**
 
 각각의`<Ad>`는 다음 도표에서 보여지는 것처럼 하나의`<InLine>`요소 또는`<Wrapper>`요소를 포함합니다.
+
 ![Inline와 Wrapper](https://github.com/gmyou/video/blob/master/asset/wiki/2.2.2.2.png?raw=true)
 
