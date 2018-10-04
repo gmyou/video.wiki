@@ -14,8 +14,28 @@ Wrapper chain and multiple Ad management is handled with three attributes for th
 **Infinite Loops**
 광고를 게재 할 때 Wrappers 체인이 포함 된 경우 Wrappers 체인이 최종 InLine VAST 응답을 가져 오지 않는 무한 루프가 가능합니다. 비디오 플레이어는 이러한 루프를 감지하고 이에 따라 반응하도록 프로그래밍 할 수 있습니다.
 
+### 4.0
+#### 2.3.5.1 Infinite Loops and Dead Ends
+When serving an ad involves a chain of wrappers, an infinite loop is possible where a chain of
+16 VAST 4.0 © IAB AUSTRALIA, 2016
+Video Player Implementation Note
+The video player is responsible for requesting tracking pixels at appropriate times during the execution of a VAST ad response.
+
+General Implementation Note
+The video player must send requests to the URIs provided in tracking elements; however, the video player is not required to do anything with the response that is returned. The response is only to acknowledge an event and to comply with the HTTP protocol. This response is typically a 200 with a 1x1 pixel image in the response body (although the response could be of any other type).
+
+Video Player Implementation Note
+If multiple <Impression> elements are provided, they must be requested at the same moment in time or as close in time as possible. In particular for
+a VAST response containing a <Linear> element, compliancy with the IAB Digital Video Measurement Guidelines. If any of the requests are delayed significantly, discrepancies may result in the counts of participating ad serving system.
+
+Wrappers never results in a final inline VAST response. Another case involves a finite number of wrappers in which the resulting inline response is used as a decisioning mechanism to find an ad instead of delivering the ad as required. In these cases, the decisioning mechanism may never return an ad or may take too long to return the ad.
+
+In general, wrappers should be limited to five before resulting in an inline response. If the player detects more than five wrappers, the player may reject any subsequent responses in the chain, replace the [ERRORCODE] macro in the VAST/Ad/Wrapper/Error URI if provided to indicate that the wrapper limit was reached, and move on to the next option for an ad. Error codes should be sent for all wrappers in the chain where provided.
+
+VPAID 4.0 offers timeout settings to prevent an ad from taking too long to load. When an inline response fails to produce an ad within the timeframe identified in VPAID or other ad framework, the player may reject the ad, send error code 304 to indicate that no ad was produced in the given timeframe, and move on to the next option for an ad. Error codes should also be sent to any wrappers preceding the inline response.
+
 **Video Player Implementation Note**
-> 비디오 플레이어는 무한 래퍼 루프를 알고 있어야하며`<Error> '또는 다른 적절한 조치로 응답 할 준비가되어 있어야합니다.
+> 비디오 플레이어는 무한 래퍼 루프를 알고 있어야하며 `<Error>` 또는 다른 적절한 조치로 응답 할 준비가되어 있어야합니다.
 
 ### Wrapper Creative
 래퍼는 비디오 플레이어를 광고의 다른 서버로 리디렉션하므로 래퍼의 광고 소재는 선택 사항입니다. 경우에 따라 광고의 컴패니언 광고 소재가 래퍼의 리소스 파일에 포함될 수 있으며 동영상 플레이어를 광고의 인라인 선형 또는 비선형 부분에 대한 다른 서버로 리디렉션하는 경우도 있습니다.
